@@ -27,7 +27,16 @@
     }
   },
   "navbar": {
-    "links": [],
+    "links": [
+      {
+        "href": "https://www.collony.ai/pricing",
+        "label": "Pricing"
+      },
+      {
+        "href": "https://discord.com/invite/na6xcu7xV7",
+        "type": "discord"
+      }
+    ],
     "primary": {
       "type": "button",
       "label": "Try free",
@@ -41,7 +50,81 @@
       "linkedin": "https://www.linkedin.com/company/collony",
       "website": "https://www.collony.ai/",
       "discord": "https://discord.com/invite/na6xcu7xV7"
-    }
+    },
+    "links": [
+      {
+        "header": "Product",
+        "items": [
+          {
+            "label": "Pricing",
+            "href": "https://www.collony.ai/pricing"
+          },
+          {
+            "label": "Compare",
+            "href": "https://www.collony.ai/compare"
+          },
+          {
+            "label": "Telegram moderation bot",
+            "href": "https://www.collony.ai/telegram-moderation-bot"
+          },
+          {
+            "label": "Discord moderation bot",
+            "href": "https://www.collony.ai/discord-moderation-bot"
+          },
+          {
+            "label": "Try free",
+            "href": "https://app.collony.ai/login?utm_source=docs&utm_medium=cta&utm_campaign=docs_footer"
+          }
+        ]
+      },
+      {
+        "header": "Learn",
+        "items": [
+          {
+            "label": "Help center",
+            "href": "/"
+          },
+          {
+            "label": "Getting started",
+            "href": "/introduction"
+          },
+          {
+            "label": "Blog",
+            "href": "https://www.collony.ai/blog"
+          }
+        ]
+      },
+      {
+        "header": "Support",
+        "items": [
+          {
+            "label": "Talk to the team on Discord",
+            "href": "https://discord.com/invite/na6xcu7xV7"
+          },
+          {
+            "label": "Telegram community",
+            "href": "https://t.me/collony_official"
+          }
+        ]
+      },
+      {
+        "header": "Company",
+        "items": [
+          {
+            "label": "About",
+            "href": "https://www.collony.ai/about"
+          },
+          {
+            "label": "Privacy policy",
+            "href": "https://www.collony.ai/privacy-policy"
+          },
+          {
+            "label": "Terms of service",
+            "href": "https://www.collony.ai/terms-of-service"
+          }
+        ]
+      }
+    ]
   },
   "search": {
     "prompt": "Search docs..."
@@ -107,62 +190,75 @@
       {
         "language": "en",
         "default": true,
-        "groups": [
+        "tabs": [
           {
-            "group": "Getting Started",
+            "tab": "Home",
+            "icon": "house",
             "pages": [
-              "introduction",
-              "login",
-              "projects",
-              "billing"
+              "index"
             ]
           },
           {
-            "group": "Configuration",
-            "pages": [
-              "bot-setup",
-              "channels",
-              "schedule",
-              "settings"
-            ]
-          },
-          {
-            "group": "Protection",
-            "pages": [
-              "protection",
-              "ai-rules",
-              "enforcement",
-              "blocklists",
-              "impersonation",
-              "surge-guard",
-              "verification"
-            ]
-          },
-          {
-            "group": "Moderation",
-            "pages": [
-              "incidents",
-              "chat-history",
-              "message",
-              "members",
-              "member-details",
-              "audit-log",
-              "chat-commands"
-            ]
-          },
-          {
-            "group": "Analytics",
-            "pages": [
-              "overview",
-              "insights"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "assistant",
-              "ai-apps"
-            ]
+            "tab": "App guide",
+            "groups": [
+              {
+                "group": "Getting started",
+                "pages": [
+                  "introduction",
+                  "login",
+                  "projects",
+                  "billing"
+                ]
+              },
+              {
+                "group": "Configuration",
+                "pages": [
+                  "bot-setup",
+                  "channels",
+                  "schedule",
+                  "settings"
+                ]
+              },
+              {
+                "group": "Protection",
+                "pages": [
+                  "protection",
+                  "ai-rules",
+                  "enforcement",
+                  "blocklists",
+                  "impersonation",
+                  "surge-guard",
+                  "verification"
+                ]
+              },
+              {
+                "group": "Moderation",
+                "pages": [
+                  "incidents",
+                  "chat-history",
+                  "message",
+                  "members",
+                  "member-details",
+                  "audit-log",
+                  "chat-commands"
+                ]
+              },
+              {
+                "group": "Analytics",
+                "pages": [
+                  "overview",
+                  "insights"
+                ]
+              },
+              {
+                "group": "AI tools",
+                "pages": [
+                  "assistant",
+                  "ai-apps"
+                ]
+              }
+            ],
+            "icon": "book-open"
           }
         ]
       },
