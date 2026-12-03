@@ -190,88 +190,62 @@
       {
         "language": "en",
         "default": true,
-        "tabs": [
+        "groups": [
           {
-            "tab": "Home",
-            "icon": "house",
+            "group": "Getting started",
             "pages": [
-              "index"
+              "index",
+              "introduction",
+              "login",
+              "projects",
+              "billing"
             ]
           },
           {
-            "tab": "Get started",
-            "groups": [
-              {
-                "group": "Getting started",
-                "pages": [
-                  "introduction",
-                  "login",
-                  "projects",
-                  "billing"
-                ]
-              },
-              {
-                "group": "Configuration",
-                "pages": [
-                  "bot-setup",
-                  "channels",
-                  "schedule",
-                  "settings"
-                ]
-              }
+            "group": "Configuration",
+            "pages": [
+              "bot-setup",
+              "channels",
+              "schedule",
+              "settings"
             ]
           },
           {
-            "tab": "Protection",
-            "groups": [
-              {
-                "group": "Protection",
-                "pages": [
-                  "protection",
-                  "ai-rules",
-                  "enforcement",
-                  "blocklists",
-                  "impersonation",
-                  "surge-guard",
-                  "verification"
-                ]
-              }
+            "group": "Protection",
+            "pages": [
+              "protection",
+              "ai-rules",
+              "enforcement",
+              "blocklists",
+              "impersonation",
+              "surge-guard",
+              "verification"
             ]
           },
           {
-            "tab": "Moderation",
-            "groups": [
-              {
-                "group": "Moderation",
-                "pages": [
-                  "incidents",
-                  "chat-history",
-                  "message",
-                  "members",
-                  "member-details",
-                  "audit-log",
-                  "chat-commands"
-                ]
-              }
+            "group": "Moderation",
+            "pages": [
+              "incidents",
+              "chat-history",
+              "message",
+              "members",
+              "member-details",
+              "audit-log",
+              "chat-commands"
             ]
           },
           {
-            "tab": "Analytics & AI",
-            "groups": [
-              {
-                "group": "Analytics",
-                "pages": [
-                  "overview",
-                  "insights"
-                ]
-              },
-              {
-                "group": "AI tools",
-                "pages": [
-                  "assistant",
-                  "ai-apps"
-                ]
-              }
+            "group": "Analytics",
+            "pages": [
+              "overview",
+              "insights"
+            ]
+          },
+          {
+            "group": "AI tools",
+            "pages": [
+              "assistant",
+              "ai-apps"
             ]
           }
         ]
