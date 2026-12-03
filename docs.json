@@ -314,87 +314,62 @@
       },
       {
         "language": "fr",
-        "tabs": [
+        "groups": [
           {
-            "tab": "Accueil",
+            "group": "Premiers pas",
             "pages": [
-              "fr/index"
+              "fr/index",
+              "fr/introduction",
+              "fr/login",
+              "fr/projects",
+              "fr/billing"
             ]
           },
           {
-            "tab": "Premiers pas",
-            "groups": [
-              {
-                "group": "Premiers pas",
-                "pages": [
-                  "fr/introduction",
-                  "fr/login",
-                  "fr/projects",
-                  "fr/billing"
-                ]
-              },
-              {
-                "group": "Configuration",
-                "pages": [
-                  "fr/bot-setup",
-                  "fr/channels",
-                  "fr/schedule",
-                  "fr/settings"
-                ]
-              }
+            "group": "Configuration",
+            "pages": [
+              "fr/bot-setup",
+              "fr/channels",
+              "fr/schedule",
+              "fr/settings"
             ]
           },
           {
-            "tab": "Protection",
-            "groups": [
-              {
-                "group": "Protection",
-                "pages": [
-                  "fr/protection",
-                  "fr/ai-rules",
-                  "fr/enforcement",
-                  "fr/blocklists",
-                  "fr/impersonation",
-                  "fr/surge-guard",
-                  "fr/verification"
-                ]
-              }
+            "group": "Protection",
+            "pages": [
+              "fr/protection",
+              "fr/ai-rules",
+              "fr/enforcement",
+              "fr/blocklists",
+              "fr/impersonation",
+              "fr/surge-guard",
+              "fr/verification"
             ]
           },
           {
-            "tab": "Modération",
-            "groups": [
-              {
-                "group": "Modération",
-                "pages": [
-                  "fr/incidents",
-                  "fr/chat-history",
-                  "fr/message",
-                  "fr/members",
-                  "fr/member-details",
-                  "fr/audit-log",
-                  "fr/chat-commands"
-                ]
-              }
+            "group": "Modération",
+            "pages": [
+              "fr/incidents",
+              "fr/chat-history",
+              "fr/message",
+              "fr/members",
+              "fr/member-details",
+              "fr/audit-log",
+              "fr/chat-commands"
             ]
           },
           {
-            "tab": "Analyses et IA",
-            "groups": [
-              {
-                "group": "Analyses",
-                "pages": [
-                  "fr/overview",
-                  "fr/insights"
-                ]
-              },
-              {
-                "group": "Outils IA",
-                "pages": [
-                  "fr/assistant",
-                  "fr/ai-apps"
-                ]
-              }
+            "group": "Analyses",
+            "pages": [
+              "fr/overview",
+              "fr/insights"
+            ]
+          },
+          {
+            "group": "Outils IA",
+            "pages": [
+              "fr/assistant",
+              "fr/ai-apps"
             ]
           }
         ]
