@@ -422,7 +422,9 @@
           },
           {
             "group": "Analisi",
-            "pages": []
+            "pages": [
+              "it/overview"
+            ]
           },
           {
             "group": "Strumenti IA",
