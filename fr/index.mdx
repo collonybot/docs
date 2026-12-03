@@ -1,0 +1,96 @@
+---
+title: "Centre d'aide collony.ai"
+sidebarTitle: "Accueil"
+description: "Des guides pour configurer collony.ai et gérer vos communautés Telegram et Discord."
+mode: "custom"
+---
+
+<div className="relative px-6 pt-20 pb-12 md:pt-28 border-b border-[#E4E4E9] bg-[linear-gradient(to_right,rgba(11,11,15,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(11,11,15,0.05)_1px,transparent_1px)] bg-[size:48px_48px]">
+  <div className="max-w-[720px] mx-auto text-center">
+    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#E4E4E9] bg-white text-[13px] text-[#4B4B56]">Centre d'aide collony.ai</span>
+    <h1 className="mt-6 text-[44px] md:text-[56px] leading-[1.05] font-semibold tracking-[-0.03em] text-[#0B0B0F]">Comment pouvons-nous vous aider ?</h1>
+    <p className="mt-4 text-[18px] leading-[1.5] text-[#4B4B56]">Des guides pour configurer collony.ai et gérer vos communautés Telegram et Discord.</p>
+
+    <SearchBox label="Rechercher des guides et des réponses" />
+  </div>
+</div>
+
+<div className="max-w-[1080px] mx-auto px-6 py-16">
+  <h2 className="text-[13px] font-medium text-[#6E6E7A] mb-5">Parcourir par thème</h2>
+
+  <Columns cols={3}>
+    <Card title="Premiers pas" icon="rocket" color="#0B0B0F" href="/fr/introduction">
+      Connectez-vous, ajoutez le bot à Telegram ou Discord et choisissez une offre.
+    </Card>
+
+    <Card title="Configuration" icon="sliders-horizontal" color="#0B0B0F" href="/fr/bot-setup">
+      Réglages du bot, base de connaissances, canaux, horaires et paramètres du projet.
+    </Card>
+
+    <Card title="Protection" icon="shield-check" color="#0B0B0F" href="/fr/protection">
+      Règles IA, sanctions, listes de blocage, usurpation, Surge Guard et vérification.
+    </Card>
+
+    <Card title="Modération" icon="messages-square" color="#0B0B0F" href="/fr/incidents">
+      Incidents, historique du chat, membres, journal d'audit et commandes du chat.
+    </Card>
+
+    <Card title="Analyses" icon="chart-no-axes-column" color="#0B0B0F" href="/fr/overview">
+      L'aperçu de ce qui demande votre attention et des informations sur votre communauté.
+    </Card>
+
+    <Card title="Outils IA" icon="sparkles" color="#0B0B0F" href="/fr/assistant">
+      Modifiez les réglages en demandant à l'Assistant, ou connectez votre propre app IA.
+    </Card>
+  </Columns>
+
+  <h2 className="text-[13px] font-medium text-[#6E6E7A] mt-16 mb-5">Questions fréquentes</h2>
+
+  <div className="grid md:grid-cols-2 gap-x-10 border-t border-[#E4E4E9]">
+    <a href="/fr/projects" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Comment ajouter le bot à Telegram ?<span className="text-[#6E6E7A]">→</span></a>
+    <a href="/fr/projects" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Comment ajouter le bot à Discord ?<span className="text-[#6E6E7A]">→</span></a>
+    <a href="/fr/ai-rules" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Comment donner à l'IA les règles de ma communauté ?<span className="text-[#6E6E7A]">→</span></a>
+    <a href="/fr/blocklists" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Que se passe-t-il quand un message correspond à une liste de blocage ?<span className="text-[#6E6E7A]">→</span></a>
+    <a href="/fr/impersonation" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Qui est protégé contre l'usurpation ?<span className="text-[#6E6E7A]">→</span></a>
+    <a href="/fr/schedule" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Comment choisir quand le bot est actif ?<span className="text-[#6E6E7A]">→</span></a>
+    <a href="/fr/chat-commands" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Quelles commandes du chat puis-je utiliser ?<span className="text-[#6E6E7A]">→</span></a>
+    <a href="/fr/billing" className="flex justify-between items-center py-4 border-b border-[#E4E4E9] text-[15px] text-[#0B0B0F] no-underline hover:text-[#0066D6]">Quelles sont les offres ?<span className="text-[#6E6E7A]">→</span></a>
+  </div>
+
+  <div className="mt-16 flex flex-col md:flex-row md:items-center justify-between gap-6 p-8 rounded-2xl bg-[#0B0B0F]">
+    <div>
+      <h2 className="text-[22px] font-semibold text-white m-0">Besoin d'aide ?</h2>
+      <p className="mt-2 mb-0 text-[15px] text-[#B4B5BC]">Parlez à l'équipe sur Discord ou Telegram.</p>
+    </div>
+
+    <div className="flex gap-3">
+      <a href="https://discord.com/invite/na6xcu7xV7" className="px-4 py-2 rounded-full bg-white text-[14px] font-medium text-[#0B0B0F] no-underline hover:bg-[#F1F1F4]">Discord</a>
+      <a href="https://t.me/collony_official" className="px-4 py-2 rounded-full border border-[#3A3A44] text-[14px] font-medium text-white no-underline hover:bg-[#1A1A20]">Telegram</a>
+    </div>
+  </div>
+
+  <div className="mt-16 pt-8 border-t border-[#E4E4E9] flex flex-col md:flex-row md:items-center justify-between gap-4 text-[14px]">
+    <span className="text-[#6E6E7A]">© collony.ai</span>
+    <div className="flex flex-wrap gap-x-6 gap-y-2">
+      <a href="https://www.collony.ai/pricing" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Tarifs</a>
+      <a href="https://www.collony.ai/blog" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Blog</a>
+      <a href="https://www.collony.ai/about" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">À propos</a>
+      <a href="https://www.collony.ai/privacy-policy" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Politique de confidentialité</a>
+      <a href="https://www.collony.ai/terms-of-service" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Conditions d'utilisation</a>
+    </div>
+  </div>
+</div>
+
+export const SearchBox = ({ label }) => {
+  const open = () => {
+    const isMac = typeof navigator !== "undefined" && /Mac|iPhone|iPad/.test(navigator.platform);
+    document.dispatchEvent(new KeyboardEvent("keydown", { key: "k", code: "KeyK", metaKey: isMac, ctrlKey: !isMac, bubbles: true }));
+  };
+  return (
+    <button type="button" onClick={open} className="mt-8 w-full max-w-[560px] mx-auto flex items-center gap-3 px-5 h-14 rounded-xl border border-[#E4E4E9] bg-white text-left text-[15px] text-[#6E6E7A] shadow-[0_1px_2px_rgba(11,11,15,0.06)] hover:border-[#C9C9D1] cursor-pointer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+      <span className="flex-1">{label}</span>
+      <kbd className="text-[12px] px-2 py-0.5 rounded-md border border-[#E4E4E9] text-[#6E6E7A]">⌘K</kbd>
+    </button>
+  );
+};
