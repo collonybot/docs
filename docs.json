@@ -266,7 +266,10 @@
         "language": "es",
         "tabs": [
           {
-            "tab": "Inicio"
+            "tab": "Inicio",
+            "pages": [
+              "es/index"
+            ]
           }
         ]
       },
@@ -274,7 +277,10 @@
         "language": "fr",
         "tabs": [
           {
-            "tab": "Accueil"
+            "tab": "Accueil",
+            "pages": [
+              "fr/index"
+            ]
           }
         ]
       },
@@ -282,7 +288,10 @@
         "language": "it",
         "tabs": [
           {
-            "tab": "Home"
+            "tab": "Home",
+            "pages": [
+              "it/index"
+            ]
           }
         ]
       },
@@ -290,7 +299,10 @@
         "language": "hi",
         "tabs": [
           {
-            "tab": "होम"
+            "tab": "होम",
+            "pages": [
+              "hi/index"
+            ]
           }
         ]
       },
@@ -298,7 +310,10 @@
         "language": "uk",
         "tabs": [
           {
-            "tab": "Головна"
+            "tab": "Головна",
+            "pages": [
+              "uk/index"
+            ]
           }
         ]
       },
@@ -306,7 +321,10 @@
         "language": "zh-Hans",
         "tabs": [
           {
-            "tab": "首页"
+            "tab": "首页",
+            "pages": [
+              "zh-Hans/index"
+            ]
           }
         ]
       },
@@ -314,7 +332,10 @@
         "language": "zh-Hant",
         "tabs": [
           {
-            "tab": "首頁"
+            "tab": "首頁",
+            "pages": [
+              "zh-Hant/index"
+            ]
           }
         ]
       },
@@ -322,7 +343,10 @@
         "language": "ru",
         "tabs": [
           {
-            "tab": "Главная"
+            "tab": "Главная",
+            "pages": [
+              "ru/index"
+            ]
           }
         ]
       }

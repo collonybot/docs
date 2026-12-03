@@ -11,7 +11,8 @@ keywords: ["help center", "collony.ai docs", "telegram moderation", "discord mod
     <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#E4E4E9] bg-white text-[13px] text-[#4B4B56]">collony.ai help center</span>
     <h1 className="mt-6 text-[44px] md:text-[56px] leading-[1.05] font-semibold tracking-[-0.03em] text-[#0B0B0F]">How can we help?</h1>
     <p className="mt-4 text-[18px] leading-[1.5] text-[#4B4B56]">Guides for setting up collony.ai and running your Telegram and Discord communities.</p>
-    <SearchBox />
+
+    <SearchBox label="Search guides and answers" />
   </div>
 </div>
 
@@ -19,22 +20,27 @@ keywords: ["help center", "collony.ai docs", "telegram moderation", "discord mod
   <h2 className="text-[13px] font-medium text-[#6E6E7A] mb-5">Browse by topic</h2>
 
   <Columns cols={3}>
-    <Card title="Getting started" icon="rocket" href="/introduction">
+    <Card title="Getting started" icon="rocket" color="#0B0B0F" href="/introduction">
       Log in, add the bot to Telegram or Discord and pick a plan.
     </Card>
-    <Card title="Configuration" icon="sliders-horizontal" href="/bot-setup">
+
+    <Card title="Configuration" icon="sliders-horizontal" color="#0B0B0F" href="/bot-setup">
       Bot setup, knowledge base, channels, schedule and project settings.
     </Card>
-    <Card title="Protection" icon="shield-check" href="/protection">
+
+    <Card title="Protection" icon="shield-check" color="#0B0B0F" href="/protection">
       AI rules, enforcement, blocklists, impersonation, Surge Guard and verification.
     </Card>
-    <Card title="Moderation" icon="messages-square" href="/incidents">
+
+    <Card title="Moderation" icon="messages-square" color="#0B0B0F" href="/incidents">
       Incidents, chat history, members, the audit log and chat commands.
     </Card>
-    <Card title="Analytics" icon="chart-no-axes-column" href="/overview">
+
+    <Card title="Analytics" icon="chart-no-axes-column" color="#0B0B0F" href="/overview">
       The overview of what needs you and insights into your community.
     </Card>
-    <Card title="AI tools" icon="sparkles" href="/assistant">
+
+    <Card title="AI tools" icon="sparkles" color="#0B0B0F" href="/assistant">
       Change settings by asking the Assistant, or connect your own AI app.
     </Card>
   </Columns>
@@ -57,14 +63,27 @@ keywords: ["help center", "collony.ai docs", "telegram moderation", "discord mod
       <h2 className="text-[22px] font-semibold text-white m-0">Still need help?</h2>
       <p className="mt-2 mb-0 text-[15px] text-[#B4B5BC]">Talk to the team on Discord or Telegram.</p>
     </div>
+
     <div className="flex gap-3">
       <a href="https://discord.com/invite/na6xcu7xV7" className="px-4 py-2 rounded-full bg-white text-[14px] font-medium text-[#0B0B0F] no-underline hover:bg-[#F1F1F4]">Discord</a>
       <a href="https://t.me/collony_official" className="px-4 py-2 rounded-full border border-[#3A3A44] text-[14px] font-medium text-white no-underline hover:bg-[#1A1A20]">Telegram</a>
     </div>
   </div>
+
+  <div className="mt-16 pt-8 border-t border-[#E4E4E9] flex flex-col md:flex-row md:items-center justify-between gap-4 text-[14px]">
+    <span className="text-[#6E6E7A]">© collony.ai</span>
+
+    <div className="flex flex-wrap gap-x-6 gap-y-2">
+      <a href="https://www.collony.ai/pricing" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Pricing</a>
+      <a href="https://www.collony.ai/blog" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Blog</a>
+      <a href="https://www.collony.ai/about" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">About</a>
+      <a href="https://www.collony.ai/privacy-policy" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Privacy policy</a>
+      <a href="https://www.collony.ai/terms-of-service" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Terms of service</a>
+    </div>
+  </div>
 </div>
 
-export const SearchBox = () => {
+export const SearchBox = ({ label }) => {
   const open = () => {
     const isMac = typeof navigator !== "undefined" && /Mac|iPhone|iPad/.test(navigator.platform);
     document.dispatchEvent(new KeyboardEvent("keydown", { key: "k", code: "KeyK", metaKey: isMac, ctrlKey: !isMac, bubbles: true }));
@@ -72,7 +91,7 @@ export const SearchBox = () => {
   return (
     <button type="button" onClick={open} className="mt-8 w-full max-w-[560px] mx-auto flex items-center gap-3 px-5 h-14 rounded-xl border border-[#E4E4E9] bg-white text-left text-[15px] text-[#6E6E7A] shadow-[0_1px_2px_rgba(11,11,15,0.06)] hover:border-[#C9C9D1] cursor-pointer">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
-      <span className="flex-1">Search guides and answers</span>
+      <span className="flex-1">{label}</span>
       <kbd className="text-[12px] px-2 py-0.5 rounded-md border border-[#E4E4E9] text-[#6E6E7A]">⌘K</kbd>
     </button>
   );
