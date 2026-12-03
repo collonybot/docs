@@ -107,61 +107,69 @@
       {
         "language": "en",
         "default": true,
-        "groups": [
+        "tabs": [
           {
-            "group": "Getting Started",
-            "pages": [
-              "introduction",
-              "login",
-              "projects",
-              "billing"
-            ]
+            "tab": "Home"
           },
           {
-            "group": "Configuration",
-            "pages": [
-              "bot-setup",
-              "channels",
-              "schedule",
-              "settings"
-            ]
-          },
-          {
-            "group": "Protection",
-            "pages": [
-              "protection",
-              "ai-rules",
-              "enforcement",
-              "blocklists",
-              "impersonation",
-              "surge-guard",
-              "verification"
-            ]
-          },
-          {
-            "group": "Moderation",
-            "pages": [
-              "incidents",
-              "chat-history",
-              "message",
-              "members",
-              "member-details",
-              "audit-log",
-              "chat-commands"
-            ]
-          },
-          {
-            "group": "Analytics",
-            "pages": [
-              "overview",
-              "insights"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "assistant",
-              "ai-apps"
+            "tab": "App guide",
+            "groups": [
+              {
+                "group": "Getting started",
+                "pages": [
+                  "introduction",
+                  "login",
+                  "projects",
+                  "billing"
+                ]
+              },
+              {
+                "group": "Configuration",
+                "pages": [
+                  "bot-setup",
+                  "channels",
+                  "schedule",
+                  "settings"
+                ]
+              },
+              {
+                "group": "Protection",
+                "pages": [
+                  "protection",
+                  "ai-rules",
+                  "enforcement",
+                  "blocklists",
+                  "impersonation",
+                  "surge-guard",
+                  "verification"
+                ]
+              },
+              {
+                "group": "Moderation",
+                "pages": [
+                  "incidents",
+                  "chat-history",
+                  "message",
+                  "members",
+                  "member-details",
+                  "audit-log",
+                  "chat-commands"
+                ]
+              },
+              {
+                "group": "Analytics",
+                "pages": [
+                  "overview",
+                  "insights"
+                ]
+              },
+              {
+                "group": "AI tools",
+                "pages": [
+                  "assistant",
+                  "ai-apps"
+                ]
+              }
             ]
           }
         ]
