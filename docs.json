@@ -200,6 +200,10 @@
           },
           {
             "tab": "App guide",
+            "icon": "book-open"
+          },
+          {
+            "tab": "Get started",
             "groups": [
               {
                 "group": "Getting started",
@@ -218,7 +222,12 @@
                   "schedule",
                   "settings"
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "tab": "Protection",
+            "groups": [
               {
                 "group": "Protection",
                 "pages": [
@@ -230,7 +239,12 @@
                   "surge-guard",
                   "verification"
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "tab": "Moderation",
+            "groups": [
               {
                 "group": "Moderation",
                 "pages": [
@@ -242,7 +256,12 @@
                   "audit-log",
                   "chat-commands"
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "tab": "Analytics & AI",
+            "groups": [
               {
                 "group": "Analytics",
                 "pages": [
@@ -257,20 +276,7 @@
                   "ai-apps"
                 ]
               }
-            ],
-            "icon": "book-open"
-          },
-          {
-            "tab": "Get started"
-          },
-          {
-            "tab": "Protection"
-          },
-          {
-            "tab": "Moderation"
-          },
-          {
-            "tab": "Analytics & AI"
+            ]
           }
         ]
       },
@@ -284,16 +290,80 @@
             ]
           },
           {
-            "tab": "Primeros pasos"
+            "tab": "Primeros pasos",
+            "groups": [
+              {
+                "group": "Primeros pasos",
+                "pages": [
+                  "es/introduction",
+                  "es/login",
+                  "es/projects",
+                  "es/billing"
+                ]
+              },
+              {
+                "group": "Configuración",
+                "pages": [
+                  "es/bot-setup",
+                  "es/channels",
+                  "es/schedule",
+                  "es/settings"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Protección"
+            "tab": "Protección",
+            "groups": [
+              {
+                "group": "Protección",
+                "pages": [
+                  "es/protection",
+                  "es/ai-rules",
+                  "es/enforcement",
+                  "es/blocklists",
+                  "es/impersonation",
+                  "es/surge-guard",
+                  "es/verification"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Moderación"
+            "tab": "Moderación",
+            "groups": [
+              {
+                "group": "Moderación",
+                "pages": [
+                  "es/incidents",
+                  "es/chat-history",
+                  "es/message",
+                  "es/members",
+                  "es/member-details",
+                  "es/audit-log",
+                  "es/chat-commands"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Analítica e IA"
+            "tab": "Analítica e IA",
+            "groups": [
+              {
+                "group": "Analítica",
+                "pages": [
+                  "es/overview",
+                  "es/insights"
+                ]
+              },
+              {
+                "group": "Herramientas de IA",
+                "pages": [
+                  "es/assistant",
+                  "es/ai-apps"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -307,16 +377,80 @@
             ]
           },
           {
-            "tab": "Premiers pas"
+            "tab": "Premiers pas",
+            "groups": [
+              {
+                "group": "Premiers pas",
+                "pages": [
+                  "fr/introduction",
+                  "fr/login",
+                  "fr/projects",
+                  "fr/billing"
+                ]
+              },
+              {
+                "group": "Configuration",
+                "pages": [
+                  "fr/bot-setup",
+                  "fr/channels",
+                  "fr/schedule",
+                  "fr/settings"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Protection"
+            "tab": "Protection",
+            "groups": [
+              {
+                "group": "Protection",
+                "pages": [
+                  "fr/protection",
+                  "fr/ai-rules",
+                  "fr/enforcement",
+                  "fr/blocklists",
+                  "fr/impersonation",
+                  "fr/surge-guard",
+                  "fr/verification"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Modération"
+            "tab": "Modération",
+            "groups": [
+              {
+                "group": "Modération",
+                "pages": [
+                  "fr/incidents",
+                  "fr/chat-history",
+                  "fr/message",
+                  "fr/members",
+                  "fr/member-details",
+                  "fr/audit-log",
+                  "fr/chat-commands"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Analyses et IA"
+            "tab": "Analyses et IA",
+            "groups": [
+              {
+                "group": "Analyses",
+                "pages": [
+                  "fr/overview",
+                  "fr/insights"
+                ]
+              },
+              {
+                "group": "Outils IA",
+                "pages": [
+                  "fr/assistant",
+                  "fr/ai-apps"
+                ]
+              }
+            ]
           }
         ]
       },
