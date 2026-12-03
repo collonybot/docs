@@ -464,16 +464,80 @@
             ]
           },
           {
-            "tab": "Per iniziare"
+            "tab": "Per iniziare",
+            "groups": [
+              {
+                "group": "Per iniziare",
+                "pages": [
+                  "it/introduction",
+                  "it/login",
+                  "it/projects",
+                  "it/billing"
+                ]
+              },
+              {
+                "group": "Configurazione",
+                "pages": [
+                  "it/bot-setup",
+                  "it/channels",
+                  "it/schedule",
+                  "it/settings"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Protezione"
+            "tab": "Protezione",
+            "groups": [
+              {
+                "group": "Protezione",
+                "pages": [
+                  "it/protection",
+                  "it/ai-rules",
+                  "it/enforcement",
+                  "it/blocklists",
+                  "it/impersonation",
+                  "it/surge-guard",
+                  "it/verification"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Moderazione"
+            "tab": "Moderazione",
+            "groups": [
+              {
+                "group": "Moderazione",
+                "pages": [
+                  "it/incidents",
+                  "it/chat-history",
+                  "it/message",
+                  "it/members",
+                  "it/member-details",
+                  "it/audit-log",
+                  "it/chat-commands"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Analisi e IA"
+            "tab": "Analisi e IA",
+            "groups": [
+              {
+                "group": "Analisi",
+                "pages": [
+                  "it/overview",
+                  "it/insights"
+                ]
+              },
+              {
+                "group": "Strumenti IA",
+                "pages": [
+                  "it/assistant",
+                  "it/ai-apps"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -487,16 +551,80 @@
             ]
           },
           {
-            "tab": "शुरुआत करें"
+            "tab": "शुरुआत करें",
+            "groups": [
+              {
+                "group": "शुरुआत करें",
+                "pages": [
+                  "hi/introduction",
+                  "hi/login",
+                  "hi/projects",
+                  "hi/billing"
+                ]
+              },
+              {
+                "group": "कॉन्फ़िगरेशन",
+                "pages": [
+                  "hi/bot-setup",
+                  "hi/channels",
+                  "hi/schedule",
+                  "hi/settings"
+                ]
+              }
+            ]
           },
           {
-            "tab": "सुरक्षा"
+            "tab": "सुरक्षा",
+            "groups": [
+              {
+                "group": "सुरक्षा",
+                "pages": [
+                  "hi/protection",
+                  "hi/ai-rules",
+                  "hi/enforcement",
+                  "hi/blocklists",
+                  "hi/impersonation",
+                  "hi/surge-guard",
+                  "hi/verification"
+                ]
+              }
+            ]
           },
           {
-            "tab": "मॉडरेशन"
+            "tab": "मॉडरेशन",
+            "groups": [
+              {
+                "group": "मॉडरेशन",
+                "pages": [
+                  "hi/incidents",
+                  "hi/chat-history",
+                  "hi/message",
+                  "hi/members",
+                  "hi/member-details",
+                  "hi/audit-log",
+                  "hi/chat-commands"
+                ]
+              }
+            ]
           },
           {
-            "tab": "एनालिटिक्स और AI"
+            "tab": "एनालिटिक्स और AI",
+            "groups": [
+              {
+                "group": "एनालिटिक्स",
+                "pages": [
+                  "hi/overview",
+                  "hi/insights"
+                ]
+              },
+              {
+                "group": "AI टूल्स",
+                "pages": [
+                  "hi/assistant",
+                  "hi/ai-apps"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -510,16 +638,80 @@
             ]
           },
           {
-            "tab": "Початок роботи"
+            "tab": "Початок роботи",
+            "groups": [
+              {
+                "group": "Початок роботи",
+                "pages": [
+                  "uk/introduction",
+                  "uk/login",
+                  "uk/projects",
+                  "uk/billing"
+                ]
+              },
+              {
+                "group": "Налаштування",
+                "pages": [
+                  "uk/bot-setup",
+                  "uk/channels",
+                  "uk/schedule",
+                  "uk/settings"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Захист"
+            "tab": "Захист",
+            "groups": [
+              {
+                "group": "Захист",
+                "pages": [
+                  "uk/protection",
+                  "uk/ai-rules",
+                  "uk/enforcement",
+                  "uk/blocklists",
+                  "uk/impersonation",
+                  "uk/surge-guard",
+                  "uk/verification"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Модерація"
+            "tab": "Модерація",
+            "groups": [
+              {
+                "group": "Модерація",
+                "pages": [
+                  "uk/incidents",
+                  "uk/chat-history",
+                  "uk/message",
+                  "uk/members",
+                  "uk/member-details",
+                  "uk/audit-log",
+                  "uk/chat-commands"
+                ]
+              }
+            ]
           },
           {
-            "tab": "Аналітика та ШІ"
+            "tab": "Аналітика та ШІ",
+            "groups": [
+              {
+                "group": "Аналітика",
+                "pages": [
+                  "uk/overview",
+                  "uk/insights"
+                ]
+              },
+              {
+                "group": "Інструменти ШІ",
+                "pages": [
+                  "uk/assistant",
+                  "uk/ai-apps"
+                ]
+              }
+            ]
           }
         ]
       },
