@@ -27,7 +27,12 @@
     }
   },
   "navbar": {
-    "links": []
+    "links": [],
+    "primary": {
+      "type": "button",
+      "label": "Try free",
+      "href": "https://app.collony.ai/login?utm_source=docs&utm_medium=cta&utm_campaign=docs_navbar"
+    }
   },
   "footer": {
     "socials": {
