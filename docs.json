@@ -3,9 +3,9 @@
   "name": "collony.ai",
   "description": "AI-powered moderation and community intelligence for Telegram and Discord.",
   "colors": {
-    "primary": "#0073E6",
+    "primary": "#0066D6",
     "light": "#4A97F0",
-    "dark": "#0066CC"
+    "dark": "#0B0B0F"
   },
   "logo": {
     "light": "/logo/collony-wordmark-ink.svg",
@@ -17,11 +17,12 @@
     "dark": "/favicon-white.svg"
   },
   "appearance": {
-    "strict": false
+    "strict": true,
+    "default": "light"
   },
   "background": {
     "color": {
-      "light": "#F4F4FA",
+      "light": "#FFFFFF",
       "dark": "#08080B"
     }
   },
