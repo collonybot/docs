@@ -585,64 +585,79 @@
       },
       {
         "language": "uk",
-        "groups": [
+        "tabs": [
           {
-            "group": "Почніть тут",
-            "pages": [
-              "uk/index",
-              "uk/quickstart",
-              "uk/introduction",
-              "uk/login",
-              "uk/projects",
-              "uk/billing"
+            "tab": "Початок роботи",
+            "groups": [
+              {
+                "group": "Почніть тут",
+                "pages": [
+                  "uk/index",
+                  "uk/quickstart",
+                  "uk/bot-setup",
+                  "uk/introduction",
+                  "uk/projects"
+                ]
+              },
+              {
+                "group": "Акаунт і допомога",
+                "pages": [
+                  "uk/login",
+                  "uk/billing",
+                  "uk/troubleshooting"
+                ]
+              }
             ]
           },
           {
-            "group": "Поведінка бота",
-            "pages": [
-              "uk/bot-setup",
-              "uk/channels",
-              "uk/schedule",
-              "uk/settings"
+            "tab": "Захист і модерація",
+            "groups": [
+              {
+                "group": "Зупинити спам і шахраїв",
+                "pages": [
+                  "uk/protection",
+                  "uk/ai-rules",
+                  "uk/enforcement",
+                  "uk/blocklists",
+                  "uk/impersonation",
+                  "uk/surge-guard",
+                  "uk/verification"
+                ]
+              },
+              {
+                "group": "Щоденна модерація",
+                "pages": [
+                  "uk/incidents",
+                  "uk/chat-history",
+                  "uk/message",
+                  "uk/members",
+                  "uk/member-details",
+                  "uk/audit-log",
+                  "uk/chat-commands"
+                ]
+              }
             ]
           },
           {
-            "group": "Зупинити спам і шахраїв",
-            "pages": [
-              "uk/protection",
-              "uk/ai-rules",
-              "uk/enforcement",
-              "uk/blocklists",
-              "uk/impersonation",
-              "uk/surge-guard",
-              "uk/verification"
-            ]
-          },
-          {
-            "group": "Щоденна модерація",
-            "pages": [
-              "uk/incidents",
-              "uk/chat-history",
-              "uk/message",
-              "uk/members",
-              "uk/member-details",
-              "uk/audit-log",
-              "uk/chat-commands"
-            ]
-          },
-          {
-            "group": "Аналітика та ШІ",
-            "pages": [
-              "uk/overview",
-              "uk/insights"
-            ]
-          },
-          {
-            "group": "Акаунт і допомога",
-            "pages": [
-              "uk/assistant",
-              "uk/ai-apps",
-              "uk/troubleshooting"
+            "tab": "Налаштування й аналітика",
+            "groups": [
+              {
+                "group": "Поведінка бота",
+                "pages": [
+                  "uk/channels",
+                  "uk/schedule",
+                  "uk/settings"
+                ]
+              },
+              {
+                "group": "Аналітика та ШІ",
+                "pages": [
+                  "uk/overview",
+                  "uk/insights",
+                  "uk/assistant",
+                  "uk/ai-apps"
+                ]
+              }
             ]
           }
         ]
@@ -783,16 +798,14 @@
             "pages": [
               "ru/index",
               "ru/quickstart",
+              "ru/bot-setup",
               "ru/introduction",
-              "ru/login",
-              "ru/projects",
-              "ru/billing"
+              "ru/projects"
             ]
           },
           {
             "group": "Поведение бота",
             "pages": [
-              "ru/bot-setup",
               "ru/channels",
               "ru/schedule",
               "ru/settings"
@@ -826,14 +839,16 @@
             "group": "Аналитика и ИИ",
             "pages": [
               "ru/overview",
-              "ru/insights"
+              "ru/insights",
+              "ru/assistant",
+              "ru/ai-apps"
             ]
           },
           {
             "group": "Аккаунт и помощь",
             "pages": [
-              "ru/assistant",
-              "ru/ai-apps",
+              "ru/login",
+              "ru/billing",
               "ru/troubleshooting"
             ]
           }
