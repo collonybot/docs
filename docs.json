@@ -511,6 +511,7 @@
             "group": "शुरुआत करें",
             "pages": [
               "hi/index",
+              "hi/quickstart",
               "hi/introduction",
               "hi/login",
               "hi/projects",
@@ -561,7 +562,8 @@
             "group": "AI टूल्स",
             "pages": [
               "hi/assistant",
-              "hi/ai-apps"
+              "hi/ai-apps",
+              "hi/troubleshooting"
             ]
           }
         ]
