@@ -248,6 +248,10 @@
               "assistant",
               "ai-apps"
             ]
+          },
+          {
+            "group": "Help",
+            "pages": []
           }
         ]
       },
