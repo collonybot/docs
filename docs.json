@@ -715,7 +715,7 @@
         "language": "zh-Hant",
         "groups": [
           {
-            "group": "快速開始",
+            "group": "從這裡開始",
             "pages": [
               "zh-Hant/index",
               "zh-Hant/quickstart",
@@ -726,7 +726,7 @@
             ]
           },
           {
-            "group": "設定",
+            "group": "調整機器人",
             "pages": [
               "zh-Hant/bot-setup",
               "zh-Hant/channels",
@@ -735,7 +735,7 @@
             ]
           },
           {
-            "group": "防護",
+            "group": "攔截垃圾訊息和詐騙",
             "pages": [
               "zh-Hant/protection",
               "zh-Hant/ai-rules",
@@ -747,7 +747,7 @@
             ]
           },
           {
-            "group": "管理",
+            "group": "日常管理",
             "pages": [
               "zh-Hant/incidents",
               "zh-Hant/chat-history",
@@ -759,14 +759,14 @@
             ]
           },
           {
-            "group": "分析",
+            "group": "洞察與 AI",
             "pages": [
               "zh-Hant/overview",
               "zh-Hant/insights"
             ]
           },
           {
-            "group": "AI 工具",
+            "group": "帳號與說明",
             "pages": [
               "zh-Hant/assistant",
               "zh-Hant/ai-apps",
