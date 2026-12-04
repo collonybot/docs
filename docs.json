@@ -195,6 +195,7 @@
             "group": "Getting started",
             "pages": [
               "index",
+              "quickstart",
               "introduction",
               "login",
               "projects",
