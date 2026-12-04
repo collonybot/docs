@@ -427,64 +427,79 @@
       },
       {
         "language": "it",
-        "groups": [
+        "tabs": [
           {
-            "group": "Inizia qui",
-            "pages": [
-              "it/index",
-              "it/quickstart",
-              "it/introduction",
-              "it/login",
-              "it/projects",
-              "it/billing"
+            "tab": "Per iniziare",
+            "groups": [
+              {
+                "group": "Inizia qui",
+                "pages": [
+                  "it/index",
+                  "it/quickstart",
+                  "it/bot-setup",
+                  "it/introduction",
+                  "it/projects"
+                ]
+              },
+              {
+                "group": "Account e assistenza",
+                "pages": [
+                  "it/login",
+                  "it/billing",
+                  "it/troubleshooting"
+                ]
+              }
             ]
           },
           {
-            "group": "Regola il bot",
-            "pages": [
-              "it/bot-setup",
-              "it/channels",
-              "it/schedule",
-              "it/settings"
+            "tab": "Proteggi e modera",
+            "groups": [
+              {
+                "group": "Ferma spam e truffe",
+                "pages": [
+                  "it/protection",
+                  "it/ai-rules",
+                  "it/enforcement",
+                  "it/blocklists",
+                  "it/impersonation",
+                  "it/surge-guard",
+                  "it/verification"
+                ]
+              },
+              {
+                "group": "Moderazione quotidiana",
+                "pages": [
+                  "it/incidents",
+                  "it/chat-history",
+                  "it/message",
+                  "it/members",
+                  "it/member-details",
+                  "it/audit-log",
+                  "it/chat-commands"
+                ]
+              }
             ]
           },
           {
-            "group": "Ferma spam e truffe",
-            "pages": [
-              "it/protection",
-              "it/ai-rules",
-              "it/enforcement",
-              "it/blocklists",
-              "it/impersonation",
-              "it/surge-guard",
-              "it/verification"
-            ]
-          },
-          {
-            "group": "Moderazione quotidiana",
-            "pages": [
-              "it/incidents",
-              "it/chat-history",
-              "it/message",
-              "it/members",
-              "it/member-details",
-              "it/audit-log",
-              "it/chat-commands"
-            ]
-          },
-          {
-            "group": "Insights e IA",
-            "pages": [
-              "it/overview",
-              "it/insights"
-            ]
-          },
-          {
-            "group": "Account e assistenza",
-            "pages": [
-              "it/assistant",
-              "it/ai-apps",
-              "it/troubleshooting"
+            "tab": "Configurazione e insights",
+            "groups": [
+              {
+                "group": "Regola il bot",
+                "pages": [
+                  "it/channels",
+                  "it/schedule",
+                  "it/settings"
+                ]
+              },
+              {
+                "group": "Insights e IA",
+                "pages": [
+                  "it/overview",
+                  "it/insights",
+                  "it/assistant",
+                  "it/ai-apps"
+                ]
+              }
             ]
           }
         ]
