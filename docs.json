@@ -779,7 +779,7 @@
         "language": "ru",
         "groups": [
           {
-            "group": "Начало работы",
+            "group": "Начните здесь",
             "pages": [
               "ru/index",
               "ru/quickstart",
@@ -790,7 +790,7 @@
             ]
           },
           {
-            "group": "Настройка",
+            "group": "Поведение бота",
             "pages": [
               "ru/bot-setup",
               "ru/channels",
@@ -799,7 +799,7 @@
             ]
           },
           {
-            "group": "Защита",
+            "group": "Остановить спам и мошенников",
             "pages": [
               "ru/protection",
               "ru/ai-rules",
@@ -811,7 +811,7 @@
             ]
           },
           {
-            "group": "Модерация",
+            "group": "Ежедневная модерация",
             "pages": [
               "ru/incidents",
               "ru/chat-history",
@@ -823,14 +823,14 @@
             ]
           },
           {
-            "group": "Аналитика",
+            "group": "Аналитика и ИИ",
             "pages": [
               "ru/overview",
               "ru/insights"
             ]
           },
           {
-            "group": "Инструменты ИИ",
+            "group": "Аккаунт и помощь",
             "pages": [
               "ru/assistant",
               "ru/ai-apps",
