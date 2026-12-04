@@ -64,11 +64,11 @@
             "href": "https://www.collony.ai/compare"
           },
           {
-            "label": "Telegram moderation bot",
+            "label": "Telegram bot",
             "href": "https://www.collony.ai/telegram-moderation-bot"
           },
           {
-            "label": "Discord moderation bot",
+            "label": "Discord bot",
             "href": "https://www.collony.ai/discord-moderation-bot"
           },
           {
@@ -98,11 +98,11 @@
         "header": "Support",
         "items": [
           {
-            "label": "Talk to the team on Discord",
+            "label": "Discord",
             "href": "https://discord.com/invite/na6xcu7xV7"
           },
           {
-            "label": "Telegram community",
+            "label": "Telegram",
             "href": "https://t.me/collony_official"
           }
         ]
