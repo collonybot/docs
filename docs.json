@@ -794,16 +794,6 @@
         "language": "ru",
         "groups": [
           {
-            "group": "Начните здесь",
-            "pages": [
-              "ru/index",
-              "ru/quickstart",
-              "ru/bot-setup",
-              "ru/introduction",
-              "ru/projects"
-            ]
-          },
-          {
             "group": "Поведение бота",
             "pages": [
               "ru/channels",
@@ -842,14 +832,6 @@
               "ru/insights",
               "ru/assistant",
               "ru/ai-apps"
-            ]
-          },
-          {
-            "group": "Аккаунт и помощь",
-            "pages": [
-              "ru/login",
-              "ru/billing",
-              "ru/troubleshooting"
             ]
           }
         ]
