@@ -745,62 +745,20 @@
         "language": "zh-Hant",
         "groups": [
           {
-            "group": "從這裡開始",
-            "pages": [
-              "zh-Hant/index",
-              "zh-Hant/quickstart",
-              "zh-Hant/introduction",
-              "zh-Hant/projects",
-              "zh-Hant/billing"
-            ]
-          },
-          {
             "group": "調整機器人",
             "pages": [
-              "zh-Hant/bot-setup",
               "zh-Hant/channels",
               "zh-Hant/schedule",
               "zh-Hant/settings"
             ]
           },
           {
-            "group": "攔截垃圾訊息和詐騙",
-            "pages": [
-              "zh-Hant/protection",
-              "zh-Hant/ai-rules",
-              "zh-Hant/enforcement",
-              "zh-Hant/blocklists",
-              "zh-Hant/impersonation",
-              "zh-Hant/surge-guard",
-              "zh-Hant/verification"
-            ]
-          },
-          {
-            "group": "日常管理",
-            "pages": [
-              "zh-Hant/incidents",
-              "zh-Hant/chat-history",
-              "zh-Hant/message",
-              "zh-Hant/members",
-              "zh-Hant/member-details",
-              "zh-Hant/audit-log",
-              "zh-Hant/chat-commands"
-            ]
-          },
-          {
             "group": "洞察與 AI",
             "pages": [
               "zh-Hant/overview",
-              "zh-Hant/insights"
-            ]
-          },
-          {
-            "group": "帳號與說明",
-            "pages": [
-              "zh-Hant/login",
+              "zh-Hant/insights",
               "zh-Hant/assistant",
-              "zh-Hant/ai-apps",
-              "zh-Hant/troubleshooting"
+              "zh-Hant/ai-apps"
             ]
           }
         ]
