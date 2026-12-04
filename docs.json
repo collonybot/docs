@@ -654,6 +654,7 @@
             "group": "快速开始",
             "pages": [
               "zh-Hans/index",
+              "zh-Hans/quickstart",
               "zh-Hans/introduction",
               "zh-Hans/login",
               "zh-Hans/projects",
@@ -704,7 +705,8 @@
             "group": "AI 工具",
             "pages": [
               "zh-Hans/assistant",
-              "zh-Hans/ai-apps"
+              "zh-Hans/ai-apps",
+              "zh-Hans/troubleshooting"
             ]
           }
         ]
@@ -716,6 +718,7 @@
             "group": "快速開始",
             "pages": [
               "zh-Hant/index",
+              "zh-Hant/quickstart",
               "zh-Hant/introduction",
               "zh-Hant/login",
               "zh-Hant/projects",
@@ -766,7 +769,8 @@
             "group": "AI 工具",
             "pages": [
               "zh-Hant/assistant",
-              "zh-Hant/ai-apps"
+              "zh-Hant/ai-apps",
+              "zh-Hant/troubleshooting"
             ]
           }
         ]
