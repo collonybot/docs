@@ -506,64 +506,79 @@
       },
       {
         "language": "hi",
-        "groups": [
+        "tabs": [
           {
-            "group": "शुरुआत करें",
-            "pages": [
-              "hi/index",
-              "hi/quickstart",
-              "hi/introduction",
-              "hi/login",
-              "hi/projects",
-              "hi/billing"
+            "tab": "शुरुआत करें",
+            "groups": [
+              {
+                "group": "यहाँ से शुरू करें",
+                "pages": [
+                  "hi/index",
+                  "hi/quickstart",
+                  "hi/bot-setup",
+                  "hi/introduction",
+                  "hi/projects"
+                ]
+              },
+              {
+                "group": "अकाउंट और मदद",
+                "pages": [
+                  "hi/login",
+                  "hi/billing",
+                  "hi/troubleshooting"
+                ]
+              }
             ]
           },
           {
-            "group": "कॉन्फ़िगरेशन",
-            "pages": [
-              "hi/bot-setup",
-              "hi/channels",
-              "hi/schedule",
-              "hi/settings"
+            "tab": "सुरक्षा और मॉडरेशन",
+            "groups": [
+              {
+                "group": "स्पैम और स्कैम रोकें",
+                "pages": [
+                  "hi/protection",
+                  "hi/ai-rules",
+                  "hi/enforcement",
+                  "hi/blocklists",
+                  "hi/impersonation",
+                  "hi/surge-guard",
+                  "hi/verification"
+                ]
+              },
+              {
+                "group": "रोज़ का मॉडरेशन",
+                "pages": [
+                  "hi/incidents",
+                  "hi/chat-history",
+                  "hi/message",
+                  "hi/members",
+                  "hi/member-details",
+                  "hi/audit-log",
+                  "hi/chat-commands"
+                ]
+              }
             ]
           },
           {
-            "group": "सुरक्षा",
-            "pages": [
-              "hi/protection",
-              "hi/ai-rules",
-              "hi/enforcement",
-              "hi/blocklists",
-              "hi/impersonation",
-              "hi/surge-guard",
-              "hi/verification"
-            ]
-          },
-          {
-            "group": "मॉडरेशन",
-            "pages": [
-              "hi/incidents",
-              "hi/chat-history",
-              "hi/message",
-              "hi/members",
-              "hi/member-details",
-              "hi/audit-log",
-              "hi/chat-commands"
-            ]
-          },
-          {
-            "group": "एनालिटिक्स",
-            "pages": [
-              "hi/overview",
-              "hi/insights"
-            ]
-          },
-          {
-            "group": "AI टूल्स",
-            "pages": [
-              "hi/assistant",
-              "hi/ai-apps",
-              "hi/troubleshooting"
+            "tab": "कॉन्फ़िगरेशन और इनसाइट्स",
+            "groups": [
+              {
+                "group": "बॉट को ट्यून करें",
+                "pages": [
+                  "hi/channels",
+                  "hi/schedule",
+                  "hi/settings"
+                ]
+              },
+              {
+                "group": "इनसाइट्स और AI",
+                "pages": [
+                  "hi/overview",
+                  "hi/insights",
+                  "hi/assistant",
+                  "hi/ai-apps"
+                ]
+              }
             ]
           }
         ]
