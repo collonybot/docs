@@ -429,7 +429,7 @@
         "language": "it",
         "groups": [
           {
-            "group": "Per iniziare",
+            "group": "Inizia qui",
             "pages": [
               "it/index",
               "it/quickstart",
@@ -440,7 +440,7 @@
             ]
           },
           {
-            "group": "Configurazione",
+            "group": "Regola il bot",
             "pages": [
               "it/bot-setup",
               "it/channels",
@@ -449,7 +449,7 @@
             ]
           },
           {
-            "group": "Protezione",
+            "group": "Ferma spam e truffe",
             "pages": [
               "it/protection",
               "it/ai-rules",
@@ -461,7 +461,7 @@
             ]
           },
           {
-            "group": "Moderazione",
+            "group": "Moderazione quotidiana",
             "pages": [
               "it/incidents",
               "it/chat-history",
@@ -473,14 +473,14 @@
             ]
           },
           {
-            "group": "Analisi",
+            "group": "Insights e IA",
             "pages": [
               "it/overview",
               "it/insights"
             ]
           },
           {
-            "group": "Strumenti IA",
+            "group": "Account e assistenza",
             "pages": [
               "it/assistant",
               "it/ai-apps",
