@@ -192,26 +192,17 @@
         "default": true,
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Start here",
             "pages": [
               "index",
-              "introduction",
-              "login",
-              "projects",
-              "billing"
-            ]
-          },
-          {
-            "group": "Configuration",
-            "pages": [
+              "quickstart",
               "bot-setup",
-              "channels",
-              "schedule",
-              "settings"
+              "introduction",
+              "projects"
             ]
           },
           {
-            "group": "Protection",
+            "group": "Stop spam and scams",
             "pages": [
               "protection",
               "ai-rules",
@@ -223,7 +214,7 @@
             ]
           },
           {
-            "group": "Moderation",
+            "group": "Day-to-day moderation",
             "pages": [
               "incidents",
               "chat-history",
@@ -235,17 +226,28 @@
             ]
           },
           {
-            "group": "Analytics",
+            "group": "Tune the bot",
             "pages": [
-              "overview",
-              "insights"
+              "channels",
+              "schedule",
+              "settings"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Insights and AI",
             "pages": [
+              "overview",
+              "insights",
               "assistant",
               "ai-apps"
+            ]
+          },
+          {
+            "group": "Account and help",
+            "pages": [
+              "login",
+              "billing",
+              "troubleshooting"
             ]
           }
         ]
