@@ -432,6 +432,7 @@
             "group": "Per iniziare",
             "pages": [
               "it/index",
+              "it/quickstart",
               "it/introduction",
               "it/login",
               "it/projects",
@@ -482,7 +483,8 @@
             "group": "Strumenti IA",
             "pages": [
               "it/assistant",
-              "it/ai-apps"
+              "it/ai-apps",
+              "it/troubleshooting"
             ]
           }
         ]

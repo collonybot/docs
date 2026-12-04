@@ -1,0 +1,96 @@
+---
+title: "Risoluzione dei problemi"
+description: "Soluzioni ai problemi più comuni con collony.ai: il bot non risponde, non modera, ha eliminato un messaggio valido o non vede il tuo gruppo."
+icon: "life-buoy"
+keywords: ["risoluzione problemi", "il bot non risponde", "il bot non elimina", "falso positivo", "aiuto"]
+hideFooterPagination: false
+---
+
+Parti dal problema che vedi. Se niente di questo lo risolve, scrivi al team su [Telegram](https://t.me/collony_official) o [Discord](https://discord.gg/na6xcu7xV7).
+
+## Il bot non fa nulla
+
+<AccordionGroup>
+  <Accordion title="Controlla l'interruttore principale">
+    **Bot attivo** nella pagina [Orari](/it/schedule) e **Bot attivo** in [Impostazioni](/it/settings) devono essere accesi. Con il bot spento non fa nulla, qualunque cosa dica l'orario. Le modifiche possono richiedere fino a 5 minuti.
+  </Accordion>
+
+  <Accordion title="Controlla che il canale sia attivo">
+    In [Canali](/it/channels), il canale deve essere attivato. In un canale disattivato il bot resta nel gruppo o nel server ma non legge, non modera e non risponde.
+  </Accordion>
+
+  <Accordion title="Controlla che il progetto sia attivo">
+    Un progetto disattivato è sospeso e il bot è spento. Riattivalo dalla pagina [Progetti](/it/projects).
+  </Accordion>
+</AccordionGroup>
+
+## Il bot non elimina, non silenzia o non banna
+
+<AccordionGroup>
+  <Accordion title="Telegram: dai al bot i permessi di amministratore">
+    Il bot ha bisogno dei permessi **eliminare messaggi, limitare membri, fissare messaggi** nel tuo gruppo. Senza, le azioni di moderazione non riescono. Vedi [Progetti](/it/projects).
+  </Accordion>
+
+  <Accordion title="Controlla l'accesso del bot al canale">
+    In [Canali](/it/channels), filtra per **Accesso del bot**. A un canale con **Limitato** o **Nessun accesso** mancano permessi. Correggi i permessi del bot su Telegram o Discord.
+  </Accordion>
+
+  <Accordion title="Controlla il ruolo del canale">
+    Un canale con **Solo chat e supporto** non viene moderato. Usa **Chat della community** o **Solo sicurezza** dove vuoi protezione.
+  </Accordion>
+
+  <Accordion title="Il bot suggerisce ban invece di bannare">
+    Con **Consenti al bot di bannare** disattivato, ogni ban diventa un suggerimento in **Da revisionare** su [Incidenti](/it/incidents). Attivalo in [Sanzioni e filtri](/it/enforcement) quando ti fidi delle decisioni del bot.
+  </Accordion>
+
+  <Accordion title="Un nuovo canale Discord non viene moderato">
+    I nuovi canali seguono le impostazioni **Nuovi canali** in [Canali](/it/channels). Con **Attiva il bot nei nuovi canali** disattivato, i nuovi canali aspettano in quella pagina finché non li attivi.
+  </Accordion>
+</AccordionGroup>
+
+## Il bot non risponde alle domande
+
+<AccordionGroup>
+  <Accordion title="Stai facendo test come amministratore">
+    Con **Rispondi agli amministratori** disattivato in [Impostazioni](/it/settings), il bot non risponde ad amministratori e moderatori. Attivalo o fai il test da un account di membro normale.
+  </Accordion>
+
+  <Accordion title="Le risposte in chat sono disattivate">
+    **Chat di base** e **Risposte FAQ** in [Impostazioni](/it/settings) decidono se il bot chiacchiera e risponde alle domande. Con entrambi disattivati, il bot modera in silenzio.
+  </Accordion>
+
+  <Accordion title="L'orario o il canale è solo sicurezza">
+    Il bot risponde solo nelle ore **Chat + Sicurezza** degli [Orari](/it/schedule) e nei canali con **Chat della community** o **Solo chat e supporto** in [Canali](/it/channels).
+  </Accordion>
+
+  <Accordion title="Il bot dice di non sapere">
+    Il bot risponde solo in base alla tua **Knowledge base** in [Configurazione del bot](/it/bot-setup). Aggiungi lì le risposte mancanti e salva.
+  </Accordion>
+</AccordionGroup>
+
+## Il bot ha eliminato un messaggio valido
+
+Apri il caso in [Incidenti](/it/incidents):
+
+- **Perdona** annulla l'azione e toglie il silenziamento o il ban. L'incidente non conta più per i ban dei recidivi.
+- **Segna come errore** annulla tutto e insegna a collony.ai a non ripeterlo.
+
+Puoi farlo anche dalla chat con `/forgive` e `/fp`. Vedi [Comandi chat](/it/chat-commands).
+
+Se il controllo sull'impersonificazione segnala il tuo team, assegna loro il ruolo di moderatore o amministratore in [Membri](/it/members). Il controllo usa i ruoli per distinguere gli amministratori veri dagli impostori.
+
+## Il mio gruppo o server non compare nell'app
+
+<AccordionGroup>
+  <Accordion title="Manca il gruppo Telegram">
+    Collega Telegram nella pagina **Account**. Se non funziona, apri [@CollonyBot](https://t.me/CollonyBot), invia `/linkweb` e fai clic sul link ricevuto entro 5 minuti. Vedi [Accesso](/it/login).
+  </Accordion>
+
+  <Accordion title="Manca il server Discord">
+    Se il bot è già sul tuo server, fai clic su **Collega Discord** nella pagina [Progetti](/it/projects).
+  </Accordion>
+</AccordionGroup>
+
+## Il bot risponde nella lingua sbagliata
+
+Il bot risponde a ogni membro nella sua lingua e, in alternativa, usa la **Lingua del bot** di [Impostazioni](/it/settings). Per limitare la chat a certe lingue, usa il preset **Enforce allowed language(s)** in [Regole IA](/it/ai-rules).
