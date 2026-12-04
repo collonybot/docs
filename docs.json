@@ -190,64 +190,79 @@
       {
         "language": "en",
         "default": true,
-        "groups": [
+        "tabs": [
           {
-            "group": "Start here",
-            "pages": [
-              "index",
-              "quickstart",
-              "bot-setup",
-              "introduction",
-              "projects"
+            "tab": "Get started",
+            "groups": [
+              {
+                "group": "Start here",
+                "pages": [
+                  "index",
+                  "quickstart",
+                  "bot-setup",
+                  "introduction",
+                  "projects"
+                ]
+              },
+              {
+                "group": "Account and help",
+                "pages": [
+                  "login",
+                  "billing",
+                  "troubleshooting"
+                ]
+              }
             ]
           },
           {
-            "group": "Stop spam and scams",
-            "pages": [
-              "protection",
-              "ai-rules",
-              "enforcement",
-              "blocklists",
-              "impersonation",
-              "surge-guard",
-              "verification"
+            "tab": "Protect and moderate",
+            "groups": [
+              {
+                "group": "Stop spam and scams",
+                "pages": [
+                  "protection",
+                  "ai-rules",
+                  "enforcement",
+                  "blocklists",
+                  "impersonation",
+                  "surge-guard",
+                  "verification"
+                ]
+              },
+              {
+                "group": "Day-to-day moderation",
+                "pages": [
+                  "incidents",
+                  "chat-history",
+                  "message",
+                  "members",
+                  "member-details",
+                  "audit-log",
+                  "chat-commands"
+                ]
+              }
             ]
           },
           {
-            "group": "Day-to-day moderation",
-            "pages": [
-              "incidents",
-              "chat-history",
-              "message",
-              "members",
-              "member-details",
-              "audit-log",
-              "chat-commands"
-            ]
-          },
-          {
-            "group": "Tune the bot",
-            "pages": [
-              "channels",
-              "schedule",
-              "settings"
-            ]
-          },
-          {
-            "group": "Insights and AI",
-            "pages": [
-              "overview",
-              "insights",
-              "assistant",
-              "ai-apps"
-            ]
-          },
-          {
-            "group": "Account and help",
-            "pages": [
-              "login",
-              "billing",
-              "troubleshooting"
+            "tab": "Configure and insights",
+            "groups": [
+              {
+                "group": "Tune the bot",
+                "pages": [
+                  "channels",
+                  "schedule",
+                  "settings"
+                ]
+              },
+              {
+                "group": "Insights and AI",
+                "pages": [
+                  "overview",
+                  "insights",
+                  "assistant",
+                  "ai-apps"
+                ]
+              }
             ]
           }
         ]
