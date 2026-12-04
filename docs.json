@@ -269,63 +269,79 @@
       },
       {
         "language": "es",
-        "groups": [
+        "tabs": [
           {
-            "group": "Primeros pasos",
-            "pages": [
-              "es/index",
-              "es/quickstart",
-              "es/introduction",
-              "es/login",
-              "es/projects",
-              "es/billing"
+            "tab": "Primeros pasos",
+            "groups": [
+              {
+                "group": "Empieza aquí",
+                "pages": [
+                  "es/index",
+                  "es/quickstart",
+                  "es/bot-setup",
+                  "es/introduction",
+                  "es/projects"
+                ]
+              },
+              {
+                "group": "Cuenta y ayuda",
+                "pages": [
+                  "es/login",
+                  "es/billing",
+                  "es/troubleshooting"
+                ]
+              }
             ]
           },
           {
-            "group": "Configuración",
-            "pages": [
-              "es/bot-setup",
-              "es/channels",
-              "es/schedule",
-              "es/settings"
+            "tab": "Proteger y moderar",
+            "groups": [
+              {
+                "group": "Frenar spam y estafas",
+                "pages": [
+                  "es/protection",
+                  "es/ai-rules",
+                  "es/enforcement",
+                  "es/blocklists",
+                  "es/impersonation",
+                  "es/surge-guard",
+                  "es/verification"
+                ]
+              },
+              {
+                "group": "Moderación diaria",
+                "pages": [
+                  "es/incidents",
+                  "es/chat-history",
+                  "es/message",
+                  "es/members",
+                  "es/member-details",
+                  "es/audit-log",
+                  "es/chat-commands"
+                ]
+              }
             ]
           },
           {
-            "group": "Protección",
-            "pages": [
-              "es/protection",
-              "es/ai-rules",
-              "es/enforcement",
-              "es/blocklists",
-              "es/impersonation",
-              "es/surge-guard",
-              "es/verification"
-            ]
-          },
-          {
-            "group": "Moderación",
-            "pages": [
-              "es/incidents",
-              "es/chat-history",
-              "es/message",
-              "es/members",
-              "es/member-details",
-              "es/audit-log",
-              "es/chat-commands"
-            ]
-          },
-          {
-            "group": "Analítica",
-            "pages": [
-              "es/overview",
-              "es/insights"
-            ]
-          },
-          {
-            "group": "Herramientas de IA",
-            "pages": [
-              "es/assistant",
-              "es/ai-apps"
+            "tab": "Configuración e insights",
+            "groups": [
+              {
+                "group": "Ajustar el bot",
+                "pages": [
+                  "es/channels",
+                  "es/schedule",
+                  "es/settings"
+                ]
+              },
+              {
+                "group": "Insights e IA",
+                "pages": [
+                  "es/overview",
+                  "es/insights",
+                  "es/assistant",
+                  "es/ai-apps"
+                ]
+              }
             ]
           }
         ]
