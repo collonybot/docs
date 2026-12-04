@@ -651,7 +651,7 @@
         "language": "zh-Hans",
         "groups": [
           {
-            "group": "快速开始",
+            "group": "从这里开始",
             "pages": [
               "zh-Hans/index",
               "zh-Hans/quickstart",
@@ -662,7 +662,7 @@
             ]
           },
           {
-            "group": "配置",
+            "group": "调整机器人",
             "pages": [
               "zh-Hans/bot-setup",
               "zh-Hans/channels",
@@ -671,7 +671,7 @@
             ]
           },
           {
-            "group": "防护",
+            "group": "拦截垃圾信息和诈骗",
             "pages": [
               "zh-Hans/protection",
               "zh-Hans/ai-rules",
@@ -683,7 +683,7 @@
             ]
           },
           {
-            "group": "管理",
+            "group": "日常管理",
             "pages": [
               "zh-Hans/incidents",
               "zh-Hans/chat-history",
@@ -695,14 +695,14 @@
             ]
           },
           {
-            "group": "分析",
+            "group": "洞察与 AI",
             "pages": [
               "zh-Hans/overview",
               "zh-Hans/insights"
             ]
           },
           {
-            "group": "AI 工具",
+            "group": "账号与帮助",
             "pages": [
               "zh-Hans/assistant",
               "zh-Hans/ai-apps",
