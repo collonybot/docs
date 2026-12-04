@@ -353,6 +353,7 @@
             "group": "Premiers pas",
             "pages": [
               "fr/index",
+              "fr/quickstart",
               "fr/introduction",
               "fr/login",
               "fr/projects",
