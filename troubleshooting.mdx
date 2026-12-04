@@ -1,0 +1,96 @@
+---
+title: "Troubleshooting"
+description: "Fixes for the most common collony.ai problems: the bot does not reply, does not moderate, removed a good message or does not see your group."
+icon: "life-buoy"
+keywords: ["troubleshooting", "bot not replying", "bot not deleting", "false positive", "help"]
+hideFooterPagination: true
+---
+
+Start with the problem you see. If none of these fix it, talk to the team on [Telegram](https://t.me/collony_official) or [Discord](https://discord.gg/na6xcu7xV7).
+
+## The bot does nothing at all
+
+<AccordionGroup>
+  <Accordion title="Check the master switch">
+    **Bot enabled** on the [Schedule](/schedule#bot-enabled) page and **Bot on** in [Settings](/settings#status) must be on. When the bot is off, it does nothing, whatever the schedule says. Changes can take up to 5 minutes to apply.
+  </Accordion>
+
+  <Accordion title="Check the channel is on">
+    On [Channels](/channels#turning-channels-on-and-off), the channel must be switched on. In a channel that is off, the bot stays in the group or server but does not read, moderate or reply.
+  </Accordion>
+
+  <Accordion title="Check the project is active">
+    A [deactivated project](/settings#deactivating-a-project) is suspended and the bot is off. Reactivate it from the [Projects](/projects#deactivated-projects) page.
+  </Accordion>
+</AccordionGroup>
+
+## The bot does not delete, mute or ban
+
+<AccordionGroup>
+  <Accordion title="Telegram: give the bot its admin rights">
+    The bot needs the **delete messages, restrict members and pin messages** rights in your group. Without them, moderation actions fail. See [Add the bot to Telegram](/projects#add-the-bot-to-telegram).
+  </Accordion>
+
+  <Accordion title="Check the bot's access to the channel">
+    On [Channels](/channels#filters), filter by **Bot access**. A channel with **Limited** or **No access** is missing permissions the bot needs. Fix the bot's permissions on Telegram or Discord.
+  </Accordion>
+
+  <Accordion title="Check the channel role">
+    A channel set to **Chat & support only** is not moderated. Use **Community chat** or **Security only** where you want protection. See [Channel roles](/channels#channel-roles).
+  </Accordion>
+
+  <Accordion title="The bot suggests bans instead of banning">
+    With **Allow bot to ban** off, every ban becomes a suggestion in **Needs review** on [Incidents](/incidents#needs-review). Turn it on in [Enforcement and filters](/enforcement#allow-bot-to-ban) when you trust the bot's decisions.
+  </Accordion>
+
+  <Accordion title="A new Discord channel is not moderated">
+    New channels follow the **New channels** settings on [Channels](/channels#new-channels). With **Turn on the bot in new channels** off, new channels wait on that page until you switch them on.
+  </Accordion>
+</AccordionGroup>
+
+## The bot does not reply to questions
+
+<AccordionGroup>
+  <Accordion title="You are testing as an admin">
+    With **Respond to Admins** off in [Settings](/settings#assistant), the bot does not reply to admins and moderators. Turn it on, or test from a regular member account.
+  </Accordion>
+
+  <Accordion title="Chat replies are switched off">
+    **Basic Chat** and **FAQ Responses** in [Settings](/settings#assistant) control whether the bot chats and answers questions. With both off, the bot moderates silently.
+  </Accordion>
+
+  <Accordion title="The schedule or channel is security only">
+    The bot only replies in **Chat + Security** hours on the [Schedule](/schedule) and in channels set to **Community chat** or **Chat & support only** on [Channels](/channels#channel-roles).
+  </Accordion>
+
+  <Accordion title="The bot says it does not know">
+    The bot only answers from your [Knowledge Base](/bot-setup#knowledge-base). Add the missing answers there and save.
+  </Accordion>
+</AccordionGroup>
+
+## The bot removed a good message
+
+Open the case on [Incidents](/incidents#actions-on-an-incident):
+
+- **Forgive** undoes the action and lifts the mute or ban. The incident no longer counts toward repeat offender bans.
+- **Mark as mistake** undoes everything and teaches collony.ai not to do it again.
+
+You can do the same from the chat with `/forgive` and `/fp`. See [Chat commands](/chat-commands).
+
+If the Impersonation Check flags your own team, give them the Moderator or Admin role in [Members](/members). The check uses roles to tell real admins from imposters.
+
+## My group or server is not in the app
+
+<AccordionGroup>
+  <Accordion title="Telegram group missing">
+    Link Telegram on your **Account** page. If linking does not work, open [@CollonyBot](https://t.me/CollonyBot), send `/linkweb` and click the link it replies with within 5 minutes. See [Link Telegram](/login#link-telegram).
+  </Accordion>
+
+  <Accordion title="Discord server missing">
+    If the bot is already on your server, click **Link Discord** on the [Projects](/projects#your-communities) page.
+  </Accordion>
+</AccordionGroup>
+
+## The bot replies in the wrong language
+
+The bot answers members in their own language and falls back to the **Bot language** in [Settings](/settings#project). To keep the chat to certain languages, use the **Enforce allowed language(s)** [rule preset](/ai-rules#rule-presets).
