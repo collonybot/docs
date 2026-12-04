@@ -3,6 +3,7 @@ title: "Довідковий центр collony.ai"
 sidebarTitle: "Головна"
 description: "Інструкції з налаштування collony.ai і керування спільнотами в Telegram та Discord."
 mode: "custom"
+icon: "house"
 ---
 
 <div className="relative px-6 pt-20 pb-12 md:pt-28 border-b border-[#E4E4E9] bg-[linear-gradient(to_right,rgba(11,11,15,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(11,11,15,0.05)_1px,transparent_1px)] bg-[size:48px_48px]">
@@ -19,28 +20,28 @@ mode: "custom"
   <h2 className="text-[13px] font-medium text-[#6E6E7A] mb-5">Теми</h2>
 
   <Columns cols={3}>
-    <Card title="Початок роботи" icon="rocket" color="#0B0B0F" href="/uk/introduction">
+    <Card title="Швидкий старт" icon="rocket" color="#0B0B0F" href="/uk/quickstart">
       Увійдіть, додайте бота в Telegram або Discord і виберіть план.
     </Card>
 
-    <Card title="Налаштування" icon="sliders-horizontal" color="#0B0B0F" href="/uk/bot-setup">
-      Налаштування бота, база знань, канали, розклад і параметри проєкту.
+    <Card title="Поведінка бота" icon="sliders-horizontal" color="#0B0B0F" href="/uk/channels">
+      Канали, розклад, мова бота й відповіді в чаті.
     </Card>
 
-    <Card title="Захист" icon="shield-check" color="#0B0B0F" href="/uk/protection">
+    <Card title="Зупинити спам і шахраїв" icon="shield-check" color="#0B0B0F" href="/uk/protection">
       Правила ШІ, санкції, чорні списки, імперсонація, Surge Guard і верифікація.
     </Card>
 
-    <Card title="Модерація" icon="messages-square" color="#0B0B0F" href="/uk/incidents">
+    <Card title="Щоденна модерація" icon="messages-square" color="#0B0B0F" href="/uk/incidents">
       Інциденти, історія чату, учасники, журнал аудиту й команди чату.
     </Card>
 
-    <Card title="Аналітика" icon="chart-no-axes-column" color="#0B0B0F" href="/uk/overview">
-      Огляд того, що потребує уваги, і дані про вашу спільноту.
+    <Card title="Аналітика та ШІ" icon="chart-no-axes-column" color="#0B0B0F" href="/uk/overview">
+      Стан спільноти, аналітика, Асистент і ШІ-застосунки.
     </Card>
 
-    <Card title="Інструменти ШІ" icon="sparkles" color="#0B0B0F" href="/uk/assistant">
-      Змінюйте налаштування через Асистента або підключіть власний ШІ-застосунок.
+    <Card title="Усунення проблем" icon="life-buoy" color="#0B0B0F" href="/uk/troubleshooting">
+      Бот не відповідає, не модерує або видалив нормальне повідомлення.
     </Card>
   </Columns>
 
@@ -71,6 +72,7 @@ mode: "custom"
 
   <div className="mt-16 pt-8 border-t border-[#E4E4E9] flex flex-col md:flex-row md:items-center justify-between gap-4 text-[14px]">
     <span className="text-[#6E6E7A]">© collony.ai</span>
+
     <div className="flex flex-wrap gap-x-6 gap-y-2">
       <a href="https://www.collony.ai/pricing" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Ціни</a>
       <a href="https://www.collony.ai/blog" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Блог</a>

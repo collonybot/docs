@@ -587,7 +587,7 @@
         "language": "uk",
         "groups": [
           {
-            "group": "Початок роботи",
+            "group": "Почніть тут",
             "pages": [
               "uk/index",
               "uk/quickstart",
@@ -598,7 +598,7 @@
             ]
           },
           {
-            "group": "Налаштування",
+            "group": "Поведінка бота",
             "pages": [
               "uk/bot-setup",
               "uk/channels",
@@ -607,7 +607,7 @@
             ]
           },
           {
-            "group": "Захист",
+            "group": "Зупинити спам і шахраїв",
             "pages": [
               "uk/protection",
               "uk/ai-rules",
@@ -619,7 +619,7 @@
             ]
           },
           {
-            "group": "Модерація",
+            "group": "Щоденна модерація",
             "pages": [
               "uk/incidents",
               "uk/chat-history",
@@ -631,14 +631,14 @@
             ]
           },
           {
-            "group": "Аналітика",
+            "group": "Аналітика та ШІ",
             "pages": [
               "uk/overview",
               "uk/insights"
             ]
           },
           {
-            "group": "Інструменти ШІ",
+            "group": "Акаунт і допомога",
             "pages": [
               "uk/assistant",
               "uk/ai-apps",
