@@ -590,6 +590,7 @@
             "group": "Початок роботи",
             "pages": [
               "uk/index",
+              "uk/quickstart",
               "uk/introduction",
               "uk/login",
               "uk/projects",
@@ -640,7 +641,8 @@
             "group": "Інструменти ШІ",
             "pages": [
               "uk/assistant",
-              "uk/ai-apps"
+              "uk/ai-apps",
+              "uk/troubleshooting"
             ]
           }
         ]
@@ -776,6 +778,7 @@
             "group": "Начало работы",
             "pages": [
               "ru/index",
+              "ru/quickstart",
               "ru/introduction",
               "ru/login",
               "ru/projects",
@@ -826,7 +829,8 @@
             "group": "Инструменты ИИ",
             "pages": [
               "ru/assistant",
-              "ru/ai-apps"
+              "ru/ai-apps",
+              "ru/troubleshooting"
             ]
           }
         ]
