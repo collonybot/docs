@@ -3,6 +3,7 @@ title: "Справочный центр collony.ai"
 sidebarTitle: "Главная"
 description: "Инструкции по настройке collony.ai и управлению сообществами в Telegram и Discord."
 mode: "custom"
+icon: "house"
 ---
 
 <div className="relative px-6 pt-20 pb-12 md:pt-28 border-b border-[#E4E4E9] bg-[linear-gradient(to_right,rgba(11,11,15,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(11,11,15,0.05)_1px,transparent_1px)] bg-[size:48px_48px]">
@@ -19,28 +20,28 @@ mode: "custom"
   <h2 className="text-[13px] font-medium text-[#6E6E7A] mb-5">Темы</h2>
 
   <Columns cols={3}>
-    <Card title="Начало работы" icon="rocket" color="#0B0B0F" href="/ru/introduction">
+    <Card title="Быстрый старт" icon="rocket" color="#0B0B0F" href="/ru/quickstart">
       Войдите, добавьте бота в Telegram или Discord и выберите план.
     </Card>
 
-    <Card title="Настройка" icon="sliders-horizontal" color="#0B0B0F" href="/ru/bot-setup">
-      Настройки бота, база знаний, каналы, расписание и параметры проекта.
+    <Card title="Поведение бота" icon="sliders-horizontal" color="#0B0B0F" href="/ru/channels">
+      Каналы, расписание, язык бота и ответы в чате.
     </Card>
 
-    <Card title="Защита" icon="shield-check" color="#0B0B0F" href="/ru/protection">
+    <Card title="Остановить спам и мошенников" icon="shield-check" color="#0B0B0F" href="/ru/protection">
       Правила ИИ, санкции, чёрные списки, имперсонация, Surge Guard и верификация.
     </Card>
 
-    <Card title="Модерация" icon="messages-square" color="#0B0B0F" href="/ru/incidents">
+    <Card title="Ежедневная модерация" icon="messages-square" color="#0B0B0F" href="/ru/incidents">
       Инциденты, история чата, участники, журнал аудита и команды чата.
     </Card>
 
-    <Card title="Аналитика" icon="chart-no-axes-column" color="#0B0B0F" href="/ru/overview">
-      Обзор того, что требует внимания, и данные о вашем сообществе.
+    <Card title="Аналитика и ИИ" icon="chart-no-axes-column" color="#0B0B0F" href="/ru/overview">
+      Состояние сообщества, аналитика, Ассистент и ИИ-приложения.
     </Card>
 
-    <Card title="Инструменты ИИ" icon="sparkles" color="#0B0B0F" href="/ru/assistant">
-      Меняйте настройки через Ассистента или подключите своё ИИ-приложение.
+    <Card title="Решение проблем" icon="life-buoy" color="#0B0B0F" href="/ru/troubleshooting">
+      Бот не отвечает, не модерирует или удалил нормальное сообщение.
     </Card>
   </Columns>
 
@@ -71,6 +72,7 @@ mode: "custom"
 
   <div className="mt-16 pt-8 border-t border-[#E4E4E9] flex flex-col md:flex-row md:items-center justify-between gap-4 text-[14px]">
     <span className="text-[#6E6E7A]">© collony.ai</span>
+
     <div className="flex flex-wrap gap-x-6 gap-y-2">
       <a href="https://www.collony.ai/pricing" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Цены</a>
       <a href="https://www.collony.ai/blog" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Блог</a>

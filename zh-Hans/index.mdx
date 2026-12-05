@@ -3,6 +3,7 @@ title: "collony.ai 帮助中心"
 sidebarTitle: "首页"
 description: "设置 collony.ai 并管理你的 Telegram 和 Discord 社区的指南。"
 mode: "custom"
+icon: "house"
 ---
 
 <div className="relative px-6 pt-20 pb-12 md:pt-28 border-b border-[#E4E4E9] bg-[linear-gradient(to_right,rgba(11,11,15,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(11,11,15,0.05)_1px,transparent_1px)] bg-[size:48px_48px]">
@@ -19,28 +20,28 @@ mode: "custom"
   <h2 className="text-[13px] font-medium text-[#6E6E7A] mb-5">按主题浏览</h2>
 
   <Columns cols={3}>
-    <Card title="快速开始" icon="rocket" color="#0B0B0F" href="/zh-Hans/introduction">
+    <Card title="快速上手" icon="rocket" color="#0B0B0F" href="/zh-Hans/quickstart">
       登录，把机器人添加到 Telegram 或 Discord，并选择方案。
     </Card>
 
-    <Card title="配置" icon="sliders-horizontal" color="#0B0B0F" href="/zh-Hans/bot-setup">
-      机器人设置、知识库、频道、日程和项目设置。
+    <Card title="调整机器人" icon="sliders-horizontal" color="#0B0B0F" href="/zh-Hans/channels">
+      频道、时间表、机器人语言和聊天回复。
     </Card>
 
-    <Card title="防护" icon="shield-check" color="#0B0B0F" href="/zh-Hans/protection">
+    <Card title="拦截垃圾信息和诈骗" icon="shield-check" color="#0B0B0F" href="/zh-Hans/protection">
       AI 规则、处置、屏蔽列表、冒充防护、Surge Guard 和验证。
     </Card>
 
-    <Card title="管理" icon="messages-square" color="#0B0B0F" href="/zh-Hans/incidents">
+    <Card title="日常管理" icon="messages-square" color="#0B0B0F" href="/zh-Hans/incidents">
       事件、聊天记录、成员、审计日志和聊天命令。
     </Card>
 
-    <Card title="分析" icon="chart-no-axes-column" color="#0B0B0F" href="/zh-Hans/overview">
-      需要你处理的事项概览，以及社区洞察。
+    <Card title="洞察与 AI" icon="chart-no-axes-column" color="#0B0B0F" href="/zh-Hans/overview">
+      社区健康、洞察、助手和 AI 应用。
     </Card>
 
-    <Card title="AI 工具" icon="sparkles" color="#0B0B0F" href="/zh-Hans/assistant">
-      通过询问助手修改设置，或连接你自己的 AI 应用。
+    <Card title="故障排查" icon="life-buoy" color="#0B0B0F" href="/zh-Hans/troubleshooting">
+      机器人不回复、不管理，或删了正常消息。
     </Card>
   </Columns>
 
@@ -71,6 +72,7 @@ mode: "custom"
 
   <div className="mt-16 pt-8 border-t border-[#E4E4E9] flex flex-col md:flex-row md:items-center justify-between gap-4 text-[14px]">
     <span className="text-[#6E6E7A]">© collony.ai</span>
+
     <div className="flex flex-wrap gap-x-6 gap-y-2">
       <a href="https://www.collony.ai/pricing" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">价格</a>
       <a href="https://www.collony.ai/blog" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">博客</a>

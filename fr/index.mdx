@@ -3,6 +3,7 @@ title: "Centre d'aide collony.ai"
 sidebarTitle: "Accueil"
 description: "Des guides pour configurer collony.ai et gérer vos communautés Telegram et Discord."
 mode: "custom"
+icon: "house"
 ---
 
 <div className="relative px-6 pt-20 pb-12 md:pt-28 border-b border-[#E4E4E9] bg-[linear-gradient(to_right,rgba(11,11,15,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(11,11,15,0.05)_1px,transparent_1px)] bg-[size:48px_48px]">
@@ -19,28 +20,28 @@ mode: "custom"
   <h2 className="text-[13px] font-medium text-[#6E6E7A] mb-5">Parcourir par thème</h2>
 
   <Columns cols={3}>
-    <Card title="Premiers pas" icon="rocket" color="#0B0B0F" href="/fr/introduction">
+    <Card title="Démarrage rapide" icon="rocket" color="#0B0B0F" href="/fr/quickstart">
       Connectez-vous, ajoutez le bot à Telegram ou Discord et choisissez une offre.
     </Card>
 
-    <Card title="Configuration" icon="sliders-horizontal" color="#0B0B0F" href="/fr/bot-setup">
-      Réglages du bot, base de connaissances, canaux, horaires et paramètres du projet.
+    <Card title="Régler le bot" icon="sliders-horizontal" color="#0B0B0F" href="/fr/channels">
+      Canaux, planning, langue du bot et réponses dans le chat.
     </Card>
 
-    <Card title="Protection" icon="shield-check" color="#0B0B0F" href="/fr/protection">
+    <Card title="Stopper spam et arnaques" icon="shield-check" color="#0B0B0F" href="/fr/protection">
       Règles IA, sanctions, listes de blocage, usurpation, Surge Guard et vérification.
     </Card>
 
-    <Card title="Modération" icon="messages-square" color="#0B0B0F" href="/fr/incidents">
+    <Card title="Modération au quotidien" icon="messages-square" color="#0B0B0F" href="/fr/incidents">
       Incidents, historique du chat, membres, journal d'audit et commandes du chat.
     </Card>
 
-    <Card title="Analyses" icon="chart-no-axes-column" color="#0B0B0F" href="/fr/overview">
-      L'aperçu de ce qui demande votre attention et des informations sur votre communauté.
+    <Card title="Analyses et IA" icon="chart-no-axes-column" color="#0B0B0F" href="/fr/overview">
+      Santé de la communauté, analyses, l'Assistant et les apps IA.
     </Card>
 
-    <Card title="Outils IA" icon="sparkles" color="#0B0B0F" href="/fr/assistant">
-      Modifiez les réglages en demandant à l'Assistant, ou connectez votre propre app IA.
+    <Card title="Dépannage" icon="life-buoy" color="#0B0B0F" href="/fr/troubleshooting">
+      Le bot ne répond pas, ne modère pas ou a supprimé un message légitime.
     </Card>
   </Columns>
 
@@ -71,6 +72,7 @@ mode: "custom"
 
   <div className="mt-16 pt-8 border-t border-[#E4E4E9] flex flex-col md:flex-row md:items-center justify-between gap-4 text-[14px]">
     <span className="text-[#6E6E7A]">© collony.ai</span>
+
     <div className="flex flex-wrap gap-x-6 gap-y-2">
       <a href="https://www.collony.ai/pricing" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Tarifs</a>
       <a href="https://www.collony.ai/blog" className="text-[#6E6E7A] no-underline hover:text-[#0B0B0F]">Blog</a>

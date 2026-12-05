@@ -1,0 +1,101 @@
+---
+title: "故障排查"
+description: "collony.ai 常见问题的解决办法：机器人不回复、不管理、删了正常消息，或看不到你的群组。"
+icon: "life-buoy"
+keywords:
+  - "故障排查"
+  - "机器人不回复"
+  - "机器人不删除"
+  - "误判"
+  - "帮助"
+hideFooterPagination: false
+---
+
+从你看到的问题开始排查。如果以下方法都不奏效，请在 [Telegram](https://t.me/collony_official) 或 [Discord](https://discord.gg/na6xcu7xV7) 联系团队。
+
+## 机器人完全没有反应
+
+<AccordionGroup>
+  <Accordion title="检查总开关">
+    [时间表](/zh-Hans/schedule)页面的 **机器人已开启** 和[设置](/zh-Hans/settings)中的 **机器人已开启** 都必须打开。机器人关闭时，无论时间表如何设置，它都不会做任何事。更改最多需要 5 分钟生效。
+  </Accordion>
+
+  <Accordion title="检查频道是否开启">
+    在[频道](/zh-Hans/channels)中，频道必须处于开启状态。在关闭的频道里，机器人仍留在群组或服务器中，但不会读取、管理或回复。
+  </Accordion>
+
+  <Accordion title="检查项目是否激活">
+    停用的项目会暂停，机器人也会关闭。在[项目](/zh-Hans/projects)页面重新激活它。
+  </Accordion>
+</AccordionGroup>
+
+## 机器人不删除、不禁言或不封禁
+
+<AccordionGroup>
+  <Accordion title="Telegram：给机器人管理员权限">
+    机器人在你的群组中需要 **删除消息、限制成员、置顶消息** 权限。没有这些权限，管理操作会失败。请参阅[项目](/zh-Hans/projects)。
+  </Accordion>
+
+  <Accordion title="检查机器人在频道中的权限">
+    在[频道](/zh-Hans/channels)中按 **机器人权限** 筛选。显示 **受限** 或 **无权限** 的频道缺少权限。请在 Telegram 或 Discord 中修复机器人的权限。
+  </Accordion>
+
+  <Accordion title="检查频道角色">
+    设为 **仅聊天和支持** 的频道不会被管理。在需要防护的地方使用 **社区聊天** 或 **仅安全**。
+  </Accordion>
+
+  <Accordion title="机器人只建议封禁而不直接封禁">
+    当 **允许机器人封禁** 关闭时，每次封禁都会变成[事件](/zh-Hans/incidents)中 **待审核** 下的一条建议。当你信任机器人的判断时，在[处罚与过滤](/zh-Hans/enforcement)中开启它。
+  </Accordion>
+
+  <Accordion title="新的 Discord 频道没有被管理">
+    新频道遵循[频道](/zh-Hans/channels)中的 **新频道** 设置。当 **在新频道中开启机器人** 关闭时，新频道会在该页面等待，直到你手动开启。
+  </Accordion>
+</AccordionGroup>
+
+## 机器人不回答问题
+
+<AccordionGroup>
+  <Accordion title="你在用管理员身份测试">
+    当[设置](/zh-Hans/settings)中的 **Respond to Admins** 关闭时，机器人不会回复管理员和版主。开启它，或用普通成员账号测试。
+  </Accordion>
+
+  <Accordion title="聊天回复已关闭">
+    [设置](/zh-Hans/settings)中的 **Basic Chat** 和 **FAQ Responses** 决定机器人是否聊天和回答问题。两者都关闭时，机器人只会静默管理。
+  </Accordion>
+
+  <Accordion title="时间表或频道设为仅安全">
+    机器人只在[时间表](/zh-Hans/schedule)的 **Chat + Security** 时段内，并且只在[频道](/zh-Hans/channels)中设为 **社区聊天** 或 **仅聊天和支持** 的频道里回复。
+  </Accordion>
+
+  <Accordion title="机器人说它不知道">
+    机器人只根据[机器人设置](/zh-Hans/bot-setup)中的 **知识库** 回答。把缺少的答案加到那里并保存。
+  </Accordion>
+</AccordionGroup>
+
+## 机器人删除了正常消息
+
+在[事件](/zh-Hans/incidents)中打开该案例：
+
+- **原谅** 撤销该操作，并解除禁言或封禁。该事件不再计入屡次违规的封禁。
+- **标记为误判** 撤销所有操作，并让 collony.ai 学会不再重复。
+
+你也可以在聊天中用 `/forgive` 和 `/fp` 完成。请参阅[聊天命令](/zh-Hans/chat-commands)。
+
+如果冒充检测标记了你的团队成员，请在[成员](/zh-Hans/members)中给他们版主或管理员角色。该检测通过角色区分真正的管理员和冒充者。
+
+## 我的群组或服务器没有出现在应用中
+
+<AccordionGroup>
+  <Accordion title="缺少 Telegram 群组">
+    在 **账号** 页面关联 Telegram。如果不行，打开 [@CollonyBot](https://t.me/CollonyBot)，发送 `/linkweb`，并在 5 分钟内点击收到的链接。请参阅[登录](/zh-Hans/login)。
+  </Accordion>
+
+  <Accordion title="缺少 Discord 服务器">
+    如果机器人已经在你的服务器上，在[项目](/zh-Hans/projects)页面点击 **Link Discord**。
+  </Accordion>
+</AccordionGroup>
+
+## 机器人用错了语言回复
+
+机器人用每位成员自己的语言回复，备用语言是[设置](/zh-Hans/settings)中的 **机器人语言**。要把聊天限制在某些语言，请使用[AI 规则](/zh-Hans/ai-rules)中的 **Enforce allowed language(s)** 预设。

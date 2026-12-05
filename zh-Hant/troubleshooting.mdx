@@ -1,0 +1,101 @@
+---
+title: "疑難排解"
+description: "collony.ai 常見問題的解決辦法：機器人不回覆、不管理、刪了正常訊息，或看不到你的群組。"
+icon: "life-buoy"
+keywords:
+  - "疑難排解"
+  - "機器人不回覆"
+  - "機器人不刪除"
+  - "誤判"
+  - "說明"
+hideFooterPagination: false
+---
+
+從你看到的問題開始排查。如果以下方法都無效，請在 [Telegram](https://t.me/collony_official) 或 [Discord](https://discord.gg/na6xcu7xV7) 聯繫團隊。
+
+## 機器人完全沒有反應
+
+<AccordionGroup>
+  <Accordion title="檢查總開關">
+    [排程](/zh-Hant/schedule)頁面的 **機器人已開啟** 和[偏好設定](/zh-Hant/settings)中的 **機器人已開啟** 都必須打開。機器人關閉時，無論排程如何設定，它都不會做任何事。變更最多需要 5 分鐘生效。
+  </Accordion>
+
+  <Accordion title="檢查頻道是否開啟">
+    在[頻道](/zh-Hant/channels)中，頻道必須處於開啟狀態。在關閉的頻道裡，機器人仍留在群組或伺服器中，但不會讀取、管理或回覆。
+  </Accordion>
+
+  <Accordion title="檢查專案是否啟用">
+    停用的專案會暫停，機器人也會關閉。在[專案](/zh-Hant/projects)頁面重新啟用它。
+  </Accordion>
+</AccordionGroup>
+
+## 機器人不刪除、不禁言或不封鎖
+
+<AccordionGroup>
+  <Accordion title="Telegram：給機器人管理員權限">
+    機器人在你的群組中需要 **刪除訊息、限制成員、置頂訊息** 權限。沒有這些權限，管理操作會失敗。請參閱[專案](/zh-Hant/projects)。
+  </Accordion>
+
+  <Accordion title="檢查機器人在頻道中的權限">
+    在[頻道](/zh-Hant/channels)中依 **機器人權限** 篩選。顯示 **受限** 或 **無權限** 的頻道缺少權限。請在 Telegram 或 Discord 中修正機器人的權限。
+  </Accordion>
+
+  <Accordion title="檢查頻道角色">
+    設為 **僅聊天和支援** 的頻道不會被管理。在需要防護的地方使用 **社群聊天** 或 **僅安全**。
+  </Accordion>
+
+  <Accordion title="機器人只建議封鎖而不直接封鎖">
+    當 **允許機器人封鎖** 關閉時，每次封鎖都會變成[事件](/zh-Hant/incidents)中 **待審查** 下的一條建議。當你信任機器人的判斷時，在[處罰與過濾](/zh-Hant/enforcement)中開啟它。
+  </Accordion>
+
+  <Accordion title="新的 Discord 頻道沒有被管理">
+    新頻道遵循[頻道](/zh-Hant/channels)中的 **新頻道** 設定。當 **在新頻道中開啟機器人** 關閉時，新頻道會在該頁面等待，直到你手動開啟。
+  </Accordion>
+</AccordionGroup>
+
+## 機器人不回答問題
+
+<AccordionGroup>
+  <Accordion title="你在用管理員身分測試">
+    當[偏好設定](/zh-Hant/settings)中的 **Respond to Admins** 關閉時，機器人不會回覆管理員和版主。開啟它，或用一般成員帳號測試。
+  </Accordion>
+
+  <Accordion title="聊天回覆已關閉">
+    [偏好設定](/zh-Hant/settings)中的 **Basic Chat** 和 **FAQ Responses** 決定機器人是否聊天和回答問題。兩者都關閉時，機器人只會靜默管理。
+  </Accordion>
+
+  <Accordion title="排程或頻道設為僅安全">
+    機器人只在[排程](/zh-Hant/schedule)的 **Chat + Security** 時段內，而且只在[頻道](/zh-Hant/channels)中設為 **社群聊天** 或 **僅聊天和支援** 的頻道裡回覆。
+  </Accordion>
+
+  <Accordion title="機器人說它不知道">
+    機器人只根據[機器人設定](/zh-Hant/bot-setup)中的 **知識庫** 回答。把缺少的答案加到那裡並儲存。
+  </Accordion>
+</AccordionGroup>
+
+## 機器人刪除了正常訊息
+
+在[事件](/zh-Hant/incidents)中打開該案例：
+
+- **原諒** 撤銷該操作，並解除禁言或封鎖。該事件不再計入屢次違規的封鎖。
+- **標記為誤判** 撤銷所有操作，並讓 collony.ai 學會不再重複。
+
+你也可以在聊天中用 `/forgive` 和 `/fp` 完成。請參閱[聊天指令](/zh-Hant/chat-commands)。
+
+如果冒充偵測標記了你的團隊成員，請在[成員](/zh-Hant/members)中給他們版主或管理員角色。該偵測透過角色區分真正的管理員和冒充者。
+
+## 我的群組或伺服器沒有出現在應用程式中
+
+<AccordionGroup>
+  <Accordion title="缺少 Telegram 群組">
+    在 **帳號** 頁面連結 Telegram。如果不行，打開 [@CollonyBot](https://t.me/CollonyBot)，傳送 `/linkweb`，並在 5 分鐘內點擊收到的連結。請參閱[登入](/zh-Hant/login)。
+  </Accordion>
+
+  <Accordion title="缺少 Discord 伺服器">
+    如果機器人已經在你的伺服器上，在[專案](/zh-Hant/projects)頁面點擊 **Link Discord**。
+  </Accordion>
+</AccordionGroup>
+
+## 機器人用錯了語言回覆
+
+機器人用每位成員自己的語言回覆，備用語言是[偏好設定](/zh-Hant/settings)中的 **機器人語言**。要把聊天限制在某些語言，請使用[AI 規則](/zh-Hant/ai-rules)中的 **Enforce allowed language(s)** 預設。
