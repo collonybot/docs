@@ -82,11 +82,11 @@
         "items": [
           {
             "label": "Help center",
-            "href": "/"
+            "href": "https://www.collony.ai/docs"
           },
           {
             "label": "Getting started",
-            "href": "/introduction"
+            "href": "https://www.collony.ai/docs/quickstart"
           },
           {
             "label": "Blog",
