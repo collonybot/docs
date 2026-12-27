@@ -46,7 +46,7 @@ https://app.collony.ai/mcp
         在 Claude 中前往 **Settings**，然後 **Connectors**，點擊 **Add custom connector**。
       </Step>
       <Step title="新增 collony.ai">
-        命名為 **Collony** 並貼上伺服器 URL：`https://app.collony.ai/mcp`。點擊 **Add**。
+        命名為 **collony.ai** 並貼上伺服器 URL：`https://app.collony.ai/mcp`。點擊 **Add**。
       </Step>
       <Step title="連接">
         點擊 **Connect**。會開啟一個 collony.ai 視窗。如果要求登入，請登入。
@@ -55,7 +55,7 @@ https://app.collony.ai/mcp
         選擇 Claude 可以使用的專案以及它可以做什麼（請參閱下方「選擇應用程式可以做什麼」）。點擊 **儲存**，你會被帶回 Claude。
       </Step>
       <Step title="試試看">
-        開始新對話並問：「用 Collony 看看，這週我的社群發生了什麼？」
+        開始新對話並問：「用 collony.ai 看看，這週我的社群發生了什麼？」
       </Step>
     </Steps>
   </Tab>
@@ -65,7 +65,7 @@ https://app.collony.ai/mcp
         在 ChatGPT 中前往 **Settings**，然後 **Apps**，開啟 **developer mode**。
       </Step>
       <Step title="建立應用程式">
-        點擊 **Create app**。命名為 **Collony** 並貼上伺服器 URL：`https://app.collony.ai/mcp`。
+        點擊 **Create app**。命名為 **collony.ai** 並貼上伺服器 URL：`https://app.collony.ai/mcp`。
       </Step>
       <Step title="連接">
         點擊 **Connect**。會開啟一個 collony.ai 視窗。如果要求登入，請登入。
@@ -74,7 +74,7 @@ https://app.collony.ai/mcp
         選擇 ChatGPT 可以使用的專案以及它可以做什麼（請參閱下方「選擇應用程式可以做什麼」）。點擊 **儲存**。
       </Step>
       <Step title="試試看">
-        開始新對話，選擇 Collony 應用程式並問：「這週我的社群發生了什麼？」
+        開始新對話，選擇 collony.ai 應用程式並問：「這週我的社群發生了什麼？」
       </Step>
     </Steps>
   </Tab>
@@ -94,7 +94,7 @@ https://app.collony.ai/mcp
         選擇 Claude Code 可以使用的專案以及它可以做什麼。點擊 **儲存** 並返回終端機。
       </Step>
       <Step title="試試看">
-        問：「用 Collony 列出我的專案並顯示本週的事件。」
+        問：「用 collony.ai 列出我的專案並顯示本週的事件。」
       </Step>
     </Steps>
   </Tab>
@@ -120,7 +120,7 @@ https://app.collony.ai/mcp
         選擇 Cursor 可以使用的專案以及它可以做什麼。點擊 **儲存**。
       </Step>
       <Step title="試試看">
-        在聊天中問：「用 Collony 列出我的專案並顯示本週的事件。」
+        在聊天中問：「用 collony.ai 列出我的專案並顯示本週的事件。」
       </Step>
     </Steps>
   </Tab>
@@ -147,7 +147,7 @@ https://app.collony.ai/mcp
         選擇 VS Code 可以使用的專案以及它可以做什麼。點擊 **儲存**。
       </Step>
       <Step title="試試看">
-        在 Copilot Chat 的代理模式中問：「用 Collony 列出我的專案並顯示本週的事件。」
+        在 Copilot Chat 的代理模式中問：「用 collony.ai 列出我的專案並顯示本週的事件。」
       </Step>
     </Steps>
   </Tab>
@@ -173,11 +173,51 @@ https://app.collony.ai/mcp
 - **禁言和封鎖上限**：應用程式每小時最多可以執行的禁言和封鎖次數，例如 20。可以防止被誤導或被欺騙的 AI 清空你的聊天。
 - **有效期**：30 天、90 天、1 年或永不到期。權限到期前 7 天你會收到提醒。
 
+## 你的 AI 應用程式可以做什麼
+
+AI 應用程式能使用哪些工具，取決於你選擇的權限。每個會變更內容的工具都標記為變更操作，這樣 AI 應用程式可以先詢問你。
+
+**任意權限（讀取）**
+
+- 列出你的專案以及你在每個專案中的角色
+- 專案概覽、機器人排程和防護設定
+- 社群活躍度、情緒、成員加入和離開
+- 管理事件和稽核紀錄
+- 尋找成員並開啟成員資料
+- 搜尋聊天訊息
+- 讀取和搜尋機器人文字（知識庫、規則、個性）
+- 列出頻道、Discord 角色、定期提醒、已排程和已傳送的訊息
+- 查看誰可以管理帳單
+
+**有管理權限時**
+
+- 禁言或解除禁言、封鎖或解除封鎖成員
+- 為成員新增或移除 Discord 角色
+- 變更 Surge Guard
+- 以機器人身分發布訊息，立即或排程
+- 編輯或取消已排程的訊息
+- 建立、變更、刪除或傳送定期提醒
+
+**有修改設定權限時**
+
+- 開啟或關閉機器人或其某項功能
+- 變更排程
+- 啟用、停用頻道或變更頻道的角色
+- 變更禁言和封鎖規則、管理開關以及新成員連結限制期
+- 變更驗證、冒充防護和私訊安全
+- 編輯機器人文字：一段內容、幾行、全文取代某個詞，或整篇文字
+- 向專案擁有者申請帳單角色
+
+有管理或修改設定權限時，AI 應用程式還可以撤銷自己所做的變更。
+
+AI 應用程式能做的事絕不會超出你在專案中的角色所允許的範圍。
+
 ## 可以問什麼
 
 <AccordionGroup>
   <Accordion title="查看社群情況">
     - 「這週我的社群發生了什麼？」
+    - 「我的社群這週怎麼樣？顯示活躍度、情緒以及仍需管理員處理的事件。」
     - 「顯示今天的事件以及機器人做了什麼。」
     - 「過去 7 天哪些問題沒人回答？」
     - 「這個月最活躍的成員是誰？」
@@ -186,10 +226,12 @@ https://app.collony.ai/mcp
   <Accordion title="管理">
     - 「找到發空投連結的成員，禁言 24 小時。」
     - 「顯示 @username 過去一天的訊息。」
+    - 「找出本月事件最多的成員，並顯示他們寫了什麼。」
   </Accordion>
 
   <Accordion title="修改設定">
     - 「週六和週日關閉聊天回覆。」
+    - 「週末關閉機器人，並把排程的時區設為 Europe/Vilnius。」
     - 「為主聊天開啟 Surge Guard。」
     - 「封鎖網域 example-scam.xyz。」
   </Accordion>
@@ -197,11 +239,13 @@ https://app.collony.ai/mcp
   <Accordion title="更新機器人的知識">
     - 「我們的發布日改到了 3 月 14 日，更新知識庫。」
     - 「新增一條 FAQ：團隊從不主動私訊。」
+    - 「我們的客服帳號從 @old_support 改成了 @new_support。把 FAQ 和規則裡的都更新一下。」
   </Accordion>
 
   <Accordion title="以機器人身分發布">
     - 「在主聊天發一則提醒：管理員從不主動私訊。」
     - 「排程週五 14:00 UTC 發布 AMA 公告。」
+    - 「明天 15:00 UTC 在公告頻道發布週五 AMA 的提醒。先給我看文字。」
   </Accordion>
 </AccordionGroup>
 
@@ -219,6 +263,17 @@ https://app.collony.ai/mcp
 
 成員訊息被視為不可信。應用程式絕不會因為某則成員訊息的要求而禁言、封鎖或發布。
 
+## 如果遇到問題
+
+| 你看到的情況 | 怎麼做 |
+| --- | --- |
+| AI 應用程式說它沒有用於禁言、發布或變更設定的工具 | 該連接的權限不包含此操作。開啟 **AI 應用程式**，點擊 **編輯** 並選擇更多權限。 |
+| "This connection has no projects" | 點擊 **編輯** 並勾選應用程式可以使用的專案。 |
+| 應用程式要求你重新連接 | 連接已到期或已中斷。從你的 AI 應用程式重新連接。 |
+| 禁言或封鎖被拒絕，並提示已達上限 | 該連接已達到每小時的禁言和封鎖上限。請等待，或在 **編輯** 中提高上限。 |
+| 變更因你的角色而被拒絕 | 應用程式只能做你在該專案中的角色所允許的事。請聯絡專案擁有者。 |
+| 某次變更出了錯 | 開啟 **最近呼叫** 並點擊 **Undo**，或讓應用程式撤銷它。 |
+
 ## 管理或中斷連接
 
 AI 應用程式頁面列出連接到專案的所有應用程式，以及連接者、權限、到期時間和最後使用時間。
@@ -227,3 +282,11 @@ AI 應用程式頁面列出連接到專案的所有應用程式，以及連接�
 - **中斷連接** 會將其移除。
 
 你也可以在 **帳號** 頁面查看你連接的所有應用程式。
+
+## 隱私與支援
+
+collony.ai 只會收到你的 AI 應用程式傳送的請求：所用工具及其輸入。它看不到你的對話、AI 應用程式的記憶或你的檔案。工具傳回的內容（例如你專案中的事件、成員資訊或聊天訊息）會傳送到你的 AI 應用程式，並由其供應商依照自己的條款處理。
+
+每次呼叫都列在 AI 應用程式頁面的 **最近呼叫** 中，每次變更也會記錄在 [稽核紀錄](/zh-Hant/audit-log) 中。請參閱我們 [隱私權政策](https://www.collony.ai/privacy-policy) 中的 AI Apps 部分。
+
+如有疑問或問題：[hello@collony.ai](mailto:hello@collony.ai)，或在我們的 [Discord](https://discord.com/invite/na6xcu7xV7) 或 [Telegram](https://t.me/collony_official) 中提問。

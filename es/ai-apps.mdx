@@ -39,7 +39,7 @@ Elige tu app y sigue los pasos.
         En Claude, ve a **Settings**, luego **Connectors**, y haz clic en **Add custom connector**.
       </Step>
       <Step title="Añade collony.ai">
-        Llámalo **Collony** y pega la URL del servidor: `https://app.collony.ai/mcp`. Haz clic en **Add**.
+        Llámalo **collony.ai** y pega la URL del servidor: `https://app.collony.ai/mcp`. Haz clic en **Add**.
       </Step>
       <Step title="Conecta">
         Haz clic en **Connect**. Se abre una ventana de collony.ai. Inicia sesión si te lo pide.
@@ -48,7 +48,7 @@ Elige tu app y sigue los pasos.
         Elige los proyectos que puede usar Claude y lo que puede hacer (consulta Elige qué puede hacer la app, más abajo). Haz clic en **Guardar**. Vuelves a Claude.
       </Step>
       <Step title="Pruébalo">
-        Abre un chat nuevo y pregunta: "Usando Collony, ¿qué pasó en mi comunidad esta semana?"
+        Abre un chat nuevo y pregunta: "Usando collony.ai, ¿qué pasó en mi comunidad esta semana?"
       </Step>
     </Steps>
   </Tab>
@@ -58,7 +58,7 @@ Elige tu app y sigue los pasos.
         En ChatGPT, ve a **Settings**, luego **Apps**, y activa el **developer mode**.
       </Step>
       <Step title="Crea la app">
-        Haz clic en **Create app**. Llámala **Collony** y pega la URL del servidor: `https://app.collony.ai/mcp`.
+        Haz clic en **Create app**. Llámala **collony.ai** y pega la URL del servidor: `https://app.collony.ai/mcp`.
       </Step>
       <Step title="Conecta">
         Haz clic en **Connect**. Se abre una ventana de collony.ai. Inicia sesión si te lo pide.
@@ -67,7 +67,7 @@ Elige tu app y sigue los pasos.
         Elige los proyectos que puede usar ChatGPT y lo que puede hacer. Haz clic en **Guardar**.
       </Step>
       <Step title="Pruébalo">
-        Abre un chat nuevo, elige la app Collony y pregunta: "¿Qué pasó en mi comunidad esta semana?"
+        Abre un chat nuevo, elige la app collony.ai y pregunta: "¿Qué pasó en mi comunidad esta semana?"
       </Step>
     </Steps>
   </Tab>
@@ -87,7 +87,7 @@ Elige tu app y sigue los pasos.
         Elige los proyectos que puede usar Claude Code y lo que puede hacer. Haz clic en **Guardar** y vuelve a la terminal.
       </Step>
       <Step title="Pruébalo">
-        Pregunta: "Usando Collony, lista mis proyectos y muéstrame los incidentes de esta semana."
+        Pregunta: "Usando collony.ai, lista mis proyectos y muéstrame los incidentes de esta semana."
       </Step>
     </Steps>
   </Tab>
@@ -113,7 +113,7 @@ Elige tu app y sigue los pasos.
         Elige los proyectos que puede usar Cursor y lo que puede hacer. Haz clic en **Guardar**.
       </Step>
       <Step title="Pruébalo">
-        En el chat, pregunta: "Usando Collony, lista mis proyectos y muéstrame los incidentes de esta semana."
+        En el chat, pregunta: "Usando collony.ai, lista mis proyectos y muéstrame los incidentes de esta semana."
       </Step>
     </Steps>
   </Tab>
@@ -140,7 +140,7 @@ Elige tu app y sigue los pasos.
         Elige los proyectos que puede usar VS Code y lo que puede hacer. Haz clic en **Guardar**.
       </Step>
       <Step title="Pruébalo">
-        En Copilot Chat, en modo agente, pregunta: "Usando Collony, lista mis proyectos y muéstrame los incidentes de esta semana."
+        En Copilot Chat, en modo agente, pregunta: "Usando collony.ai, lista mis proyectos y muéstrame los incidentes de esta semana."
       </Step>
     </Steps>
   </Tab>
@@ -166,11 +166,51 @@ También fijas:
 - **Limitar silencios y baneos**: el máximo de silencios y baneos que la app puede hacer por hora, por ejemplo 20. Evita que una IA confundida o engañada arrase tu chat.
 - **Caducidad**: 30 días, 90 días, 1 año o nunca. Recibes un aviso 7 días antes de que termine el acceso.
 
+## Qué puede hacer tu app de IA
+
+Las herramientas que recibe tu app de IA dependen del acceso que elegiste. Cada herramienta que cambia algo está marcada como cambio, para que tu app de IA pueda preguntarte antes.
+
+**Con cualquier acceso (lectura)**
+
+- Listar tus proyectos y tu rol en cada uno
+- Resumen del proyecto, horario del bot y ajustes de protección
+- Actividad de la comunidad, sentimiento, altas y bajas de miembros
+- Incidentes de moderación y el Registro de auditoría
+- Buscar miembros y abrir el perfil de un miembro
+- Buscar mensajes del chat
+- Leer y buscar en los textos del bot (base de conocimiento, reglas, personalidad)
+- Listar canales, roles de Discord, recordatorios periódicos y mensajes programados y enviados
+- Ver quién puede gestionar la facturación
+
+**Con moderación**
+
+- Silenciar o quitar el silencio, banear o desbanear miembros
+- Añadir o quitar un rol de Discord a un miembro
+- Cambiar Surge Guard
+- Publicar un mensaje como el bot, ahora o programado
+- Editar o cancelar un mensaje programado
+- Crear, cambiar, eliminar o enviar un recordatorio periódico
+
+**Con cambiar ajustes**
+
+- Activar o desactivar el bot o una de sus funciones
+- Cambiar el horario
+- Activar, desactivar o cambiar el rol de un canal
+- Cambiar las reglas de silencio y baneo, los interruptores de moderación y el periodo de enlaces para miembros nuevos
+- Cambiar la verificación, la protección contra suplantación y la seguridad de los mensajes privados
+- Editar los textos del bot: un pasaje, algunas líneas, una palabra en todas partes o el texto completo
+- Pedir al propietario del proyecto el rol de facturación
+
+Con moderación o cambiar ajustes, tu app de IA también puede deshacer un cambio que hizo.
+
+Una app de IA nunca puede hacer más de lo que permite tu propio rol en el proyecto.
+
 ## Qué pedirle
 
 <AccordionGroup>
   <Accordion title="Revisar tu comunidad">
     - "¿Qué pasó en mi comunidad esta semana?"
+    - "¿Cómo le fue a mi comunidad esta semana? Muestra la actividad, el ánimo y los incidentes que aún necesitan un administrador."
     - "Muéstrame los incidentes de hoy y lo que hizo el bot."
     - "¿Qué preguntas quedaron sin respuesta en los últimos 7 días?"
     - "¿Quiénes son los miembros más activos este mes?"
@@ -178,19 +218,23 @@ También fijas:
   <Accordion title="Moderar">
     - "Busca al miembro que publica enlaces de airdrops y siléncialo 24 horas."
     - "Muéstrame los mensajes de @usuario del último día."
+    - "Busca a los miembros con más incidentes este mes y muéstrame lo que escribieron."
   </Accordion>
   <Accordion title="Cambiar ajustes">
     - "Desactiva las respuestas en el chat el sábado y el domingo."
+    - "Apaga el bot los fines de semana y pon la zona horaria del horario en Europe/Vilnius."
     - "Activa Surge Guard en el chat principal."
     - "Bloquea el dominio example-scam.xyz."
   </Accordion>
   <Accordion title="Actualizar lo que sabe el bot">
     - "Nuestro lanzamiento pasó al 14 de marzo. Actualiza la base de conocimiento."
     - "Añade una respuesta a las FAQ: el equipo nunca escribe primero por privado."
+    - "Nuestro usuario de soporte cambió de @old_support a @new_support. Actualízalo en todas partes en las FAQ y las reglas."
   </Accordion>
   <Accordion title="Publicar como el bot">
     - "Publica un recordatorio en el chat principal de que los administradores nunca escriben primero por privado."
     - "Programa un anuncio del AMA para el viernes a las 14:00 UTC."
+    - "Publica un recordatorio del AMA del viernes en el canal de anuncios mañana a las 15:00 UTC. Muéstrame primero el texto."
   </Accordion>
 </AccordionGroup>
 
@@ -208,6 +252,17 @@ Abre **Ajustes** y luego **Conectar o gestionar apps de IA**. En **Llamadas reci
 
 Los mensajes de los miembros se tratan como no fiables. La app nunca silencia, banea ni publica porque el mensaje de un miembro se lo pida.
 
+## Si algo no funciona
+
+| Qué ves | Qué hacer |
+| --- | --- |
+| Tu app de IA dice que no tiene ninguna herramienta para silenciar, publicar o cambiar un ajuste | El acceso de la conexión no lo incluye. Abre **Apps de IA**, haz clic en **Editar** y elige más acceso. |
+| "This connection has no projects" | Haz clic en **Editar** y marca los proyectos que la app puede usar. |
+| La app te pide que conectes de nuevo | La conexión caducó o se desconectó. Conéctala de nuevo desde tu app de IA. |
+| Se rechaza un silencio o baneo con un mensaje de límite | La conexión alcanzó su límite por hora de silencios y baneos. Espera o sube el límite en **Editar**. |
+| Se rechaza un cambio por tu rol | La app solo puede hacer lo que permite tu rol en ese proyecto. Pregunta a un propietario del proyecto. |
+| Un cambio salió mal | Abre **Llamadas recientes** y haz clic en **Deshacer**, o pide a la app que lo deshaga. |
+
 ## Gestionar o desconectar
 
 La página Apps de IA lista cada app conectada al proyecto, con quién la conectó, su acceso, cuándo caduca y cuándo se usó por última vez.
@@ -216,3 +271,11 @@ La página Apps de IA lista cada app conectada al proyecto, con quién la conect
 - **Desconectar** la quita.
 
 También puedes ver todas tus apps conectadas en tu página **Cuenta**.
+
+## Privacidad y soporte
+
+collony.ai solo recibe las solicitudes que envía tu app de IA: la herramienta y sus datos de entrada. No ve tu conversación, la memoria de tu app de IA ni tus archivos. Lo que devuelve una herramienta (por ejemplo, incidentes, datos de miembros o mensajes del chat de tus proyectos) va a tu app de IA, y su proveedor lo trata según sus propios términos.
+
+Cada llamada aparece en **Llamadas recientes** en la página Apps de IA, y cada cambio también está en el [Registro de auditoría](/es/audit-log). Consulta la sección AI Apps de nuestra [Política de privacidad](https://www.collony.ai/privacy-policy).
+
+Preguntas o problemas: [hello@collony.ai](mailto:hello@collony.ai), o pregunta en nuestro [Discord](https://discord.com/invite/na6xcu7xV7) o [Telegram](https://t.me/collony_official).

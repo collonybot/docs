@@ -46,7 +46,7 @@ https://app.collony.ai/mcp
         在 Claude 中前往 **Settings**，然后 **Connectors**，点击 **Add custom connector**。
       </Step>
       <Step title="添加 collony.ai">
-        命名为 **Collony** 并粘贴服务器 URL：`https://app.collony.ai/mcp`。点击 **Add**。
+        命名为 **collony.ai** 并粘贴服务器 URL：`https://app.collony.ai/mcp`。点击 **Add**。
       </Step>
       <Step title="连接">
         点击 **Connect**。会打开一个 collony.ai 窗口。如果要求登录，请登录。
@@ -55,7 +55,7 @@ https://app.collony.ai/mcp
         选择 Claude 可以使用的项目以及它可以做什么（参见下方“选择应用可以做什么”）。点击 **保存**，你会被带回 Claude。
       </Step>
       <Step title="试一试">
-        开始新对话并问：“用 Collony 看看，这周我的社区发生了什么？”
+        开始新对话并问：“用 collony.ai 看看，这周我的社区发生了什么？”
       </Step>
     </Steps>
   </Tab>
@@ -65,7 +65,7 @@ https://app.collony.ai/mcp
         在 ChatGPT 中前往 **Settings**，然后 **Apps**，开启 **developer mode**。
       </Step>
       <Step title="创建应用">
-        点击 **Create app**。命名为 **Collony** 并粘贴服务器 URL：`https://app.collony.ai/mcp`。
+        点击 **Create app**。命名为 **collony.ai** 并粘贴服务器 URL：`https://app.collony.ai/mcp`。
       </Step>
       <Step title="连接">
         点击 **Connect**。会打开一个 collony.ai 窗口。如果要求登录，请登录。
@@ -74,7 +74,7 @@ https://app.collony.ai/mcp
         选择 ChatGPT 可以使用的项目以及它可以做什么（参见下方“选择应用可以做什么”）。点击 **保存**。
       </Step>
       <Step title="试一试">
-        开始新对话，选择 Collony 应用并问：“这周我的社区发生了什么？”
+        开始新对话，选择 collony.ai 应用并问：“这周我的社区发生了什么？”
       </Step>
     </Steps>
   </Tab>
@@ -94,7 +94,7 @@ https://app.collony.ai/mcp
         选择 Claude Code 可以使用的项目以及它可以做什么。点击 **保存** 并返回终端。
       </Step>
       <Step title="试一试">
-        问：“用 Collony 列出我的项目并显示本周的事件。”
+        问：“用 collony.ai 列出我的项目并显示本周的事件。”
       </Step>
     </Steps>
   </Tab>
@@ -120,7 +120,7 @@ https://app.collony.ai/mcp
         选择 Cursor 可以使用的项目以及它可以做什么。点击 **保存**。
       </Step>
       <Step title="试一试">
-        在聊天中问：“用 Collony 列出我的项目并显示本周的事件。”
+        在聊天中问：“用 collony.ai 列出我的项目并显示本周的事件。”
       </Step>
     </Steps>
   </Tab>
@@ -147,7 +147,7 @@ https://app.collony.ai/mcp
         选择 VS Code 可以使用的项目以及它可以做什么。点击 **保存**。
       </Step>
       <Step title="试一试">
-        在 Copilot Chat 的智能体模式中问：“用 Collony 列出我的项目并显示本周的事件。”
+        在 Copilot Chat 的智能体模式中问：“用 collony.ai 列出我的项目并显示本周的事件。”
       </Step>
     </Steps>
   </Tab>
@@ -173,11 +173,51 @@ https://app.collony.ai/mcp
 - **禁言和封禁上限**：应用每小时最多可以执行的禁言和封禁次数，例如 20。可以防止被误导或被欺骗的 AI 清空你的聊天。
 - **有效期**：30 天、90 天、1 年或永不过期。权限到期前 7 天你会收到提醒。
 
+## 你的 AI 应用可以做什么
+
+AI 应用能使用哪些工具，取决于你选择的权限。每个会更改内容的工具都标记为更改操作，这样 AI 应用可以先询问你。
+
+**任意权限（读取）**
+
+- 列出你的项目以及你在每个项目中的角色
+- 项目概览、机器人时间表和防护设置
+- 社区活跃度、情绪、成员加入和离开
+- 管理事件和审计日志
+- 查找成员并打开成员资料
+- 搜索聊天消息
+- 读取和搜索机器人文本（知识库、规则、个性）
+- 列出频道、Discord 角色、定期提醒、已安排和已发送的消息
+- 查看谁可以管理账单
+
+**有管理权限时**
+
+- 禁言或解除禁言、封禁或解封成员
+- 为成员添加或移除 Discord 角色
+- 更改 Surge Guard
+- 以机器人身份发布消息，立即或定时
+- 编辑或取消已安排的消息
+- 创建、更改、删除或发送定期提醒
+
+**有修改设置权限时**
+
+- 开启或关闭机器人或其某项功能
+- 更改时间表
+- 启用、停用频道或更改频道的角色
+- 更改禁言和封禁规则、管理开关以及新成员链接限制期
+- 更改验证、冒充防护和私信安全
+- 编辑机器人文本：一段内容、几行、全文替换某个词，或整篇文本
+- 向项目所有者申请账单角色
+
+有管理或修改设置权限时，AI 应用还可以撤销自己所做的更改。
+
+AI 应用能做的事绝不会超出你在项目中的角色所允许的范围。
+
 ## 可以问什么
 
 <AccordionGroup>
   <Accordion title="查看社区情况">
     - “这周我的社区发生了什么？”
+    - “我的社区这周怎么样？显示活跃度、情绪以及仍需管理员处理的事件。”
     - “显示今天的事件以及机器人做了什么。”
     - “过去 7 天哪些问题没人回答？”
     - “这个月最活跃的成员是谁？”
@@ -186,10 +226,12 @@ https://app.collony.ai/mcp
   <Accordion title="管理">
     - “找到发空投链接的成员，禁言 24 小时。”
     - “显示 @username 过去一天的消息。”
+    - “找出本月事件最多的成员，并显示他们写了什么。”
   </Accordion>
 
   <Accordion title="修改设置">
     - “周六和周日关闭聊天回复。”
+    - “周末关闭机器人，并把时间表的时区设为 Europe/Vilnius。”
     - “为主聊天开启 Surge Guard。”
     - “屏蔽域名 example-scam.xyz。”
   </Accordion>
@@ -197,11 +239,13 @@ https://app.collony.ai/mcp
   <Accordion title="更新机器人的知识">
     - “我们的发布日改到了 3 月 14 日，更新知识库。”
     - “添加一条 FAQ：团队从不主动私信。”
+    - “我们的客服账号从 @old_support 改成了 @new_support。把 FAQ 和规则里的都更新一下。”
   </Accordion>
 
   <Accordion title="以机器人身份发布">
     - “在主聊天发一条提醒：管理员从不主动私信。”
     - “安排周五 14:00 UTC 发布 AMA 公告。”
+    - “明天 15:00 UTC 在公告频道发布周五 AMA 的提醒。先给我看文本。”
   </Accordion>
 </AccordionGroup>
 
@@ -219,6 +263,17 @@ https://app.collony.ai/mcp
 
 成员消息被视为不可信。应用绝不会因为某条成员消息的要求而禁言、封禁或发布。
 
+## 如果遇到问题
+
+| 你看到的情况 | 怎么做 |
+| --- | --- |
+| AI 应用说它没有用于禁言、发布或更改设置的工具 | 该连接的权限不包含此操作。打开 **AI 应用**，点击 **编辑** 并选择更多权限。 |
+| "This connection has no projects" | 点击 **编辑** 并勾选应用可以使用的项目。 |
+| 应用要求你重新连接 | 连接已过期或已断开。从你的 AI 应用重新连接。 |
+| 禁言或封禁被拒绝，并提示已达上限 | 该连接已达到每小时的禁言和封禁上限。请等待，或在 **编辑** 中提高上限。 |
+| 更改因你的角色而被拒绝 | 应用只能做你在该项目中的角色所允许的事。请联系项目所有者。 |
+| 某次更改出了错 | 打开 **最近调用** 并点击 **Undo**，或让应用撤销它。 |
+
 ## 管理或断开连接
 
 AI 应用页面列出连接到项目的所有应用，以及连接者、权限、到期时间和最后使用时间。
@@ -227,3 +282,11 @@ AI 应用页面列出连接到项目的所有应用，以及连接者、权限�
 - **断开连接** 会将其移除。
 
 你也可以在 **账号** 页面查看你连接的所有应用。
+
+## 隐私与支持
+
+collony.ai 只会收到你的 AI 应用发送的请求：所用工具及其输入。它看不到你的对话、AI 应用的记忆或你的文件。工具返回的内容（例如你项目中的事件、成员信息或聊天消息）会发送到你的 AI 应用，并由其提供商按照自己的条款处理。
+
+每次调用都列在 AI 应用页面的 **最近调用** 中，每次更改也会记录在 [审计日志](/zh-Hans/audit-log) 中。参见我们 [隐私政策](https://www.collony.ai/privacy-policy) 中的 AI Apps 部分。
+
+如有疑问或问题：[hello@collony.ai](mailto:hello@collony.ai)，或在我们的 [Discord](https://discord.com/invite/na6xcu7xV7) 或 [Telegram](https://t.me/collony_official) 中提问。
