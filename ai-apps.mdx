@@ -48,7 +48,7 @@ Pick your app and follow the steps.
         In Claude, go to **Settings**, then **Connectors**, and click **Add custom connector**.
       </Step>
       <Step title="Add collony.ai">
-        Name it **Collony** and paste the server URL: `https://app.collony.ai/mcp`. Click **Add**.
+        Name it **collony.ai** and paste the server URL: `https://app.collony.ai/mcp`. Click **Add**.
       </Step>
       <Step title="Connect">
         Click **Connect**. A collony.ai window opens. Sign in if you are asked to.
@@ -57,7 +57,7 @@ Pick your app and follow the steps.
         Pick the projects Claude may use and what it may do (see [Choose what the app may do](#choose-what-the-app-may-do)). Click **Save**. You are sent back to Claude.
       </Step>
       <Step title="Try it">
-        Start a new chat and ask: "Using Collony, what happened in my community this week?"
+        Start a new chat and ask: "Using collony.ai, what happened in my community this week?"
       </Step>
     </Steps>
   </Tab>
@@ -67,7 +67,7 @@ Pick your app and follow the steps.
         In ChatGPT, go to **Settings**, then **Apps**, and turn on **developer mode**.
       </Step>
       <Step title="Create the app">
-        Click **Create app**. Name it **Collony** and paste the server URL: `https://app.collony.ai/mcp`.
+        Click **Create app**. Name it **collony.ai** and paste the server URL: `https://app.collony.ai/mcp`.
       </Step>
       <Step title="Connect">
         Click **Connect**. A collony.ai window opens. Sign in if you are asked to.
@@ -76,7 +76,7 @@ Pick your app and follow the steps.
         Pick the projects ChatGPT may use and what it may do (see [Choose what the app may do](#choose-what-the-app-may-do)). Click **Save**.
       </Step>
       <Step title="Try it">
-        Start a new chat, select the Collony app and ask: "What happened in my community this week?"
+        Start a new chat, select the collony.ai app and ask: "What happened in my community this week?"
       </Step>
     </Steps>
   </Tab>
@@ -96,7 +96,7 @@ Pick your app and follow the steps.
         Pick the projects Claude Code may use and what it may do. Click **Save** and go back to the terminal.
       </Step>
       <Step title="Try it">
-        Ask: "Using Collony, list my projects and show this week's incidents."
+        Ask: "Using collony.ai, list my projects and show this week's incidents."
       </Step>
     </Steps>
   </Tab>
@@ -122,7 +122,7 @@ Pick your app and follow the steps.
         Pick the projects Cursor may use and what it may do. Click **Save**.
       </Step>
       <Step title="Try it">
-        In the chat, ask: "Using Collony, list my projects and show this week's incidents."
+        In the chat, ask: "Using collony.ai, list my projects and show this week's incidents."
       </Step>
     </Steps>
   </Tab>
@@ -149,7 +149,7 @@ Pick your app and follow the steps.
         Pick the projects VS Code may use and what it may do. Click **Save**.
       </Step>
       <Step title="Try it">
-        In Copilot Chat, in agent mode, ask: "Using Collony, list my projects and show this week's incidents."
+        In Copilot Chat, in agent mode, ask: "Using collony.ai, list my projects and show this week's incidents."
       </Step>
     </Steps>
   </Tab>
@@ -175,11 +175,51 @@ You also set:
 - **Limit mutes and bans**: the most mutes and bans the app can make per hour, for example 20. It stops a confused or tricked AI from sweeping your chat.
 - **Expires**: 30 days, 90 days, 1 year or never. You get a warning 7 days before access ends.
 
+## What your AI app can do
+
+The tools your AI app gets depend on the access you chose. Every tool that changes something is marked as a change, so your AI app can ask you first.
+
+**With any access (read)**
+
+- List your projects and your role in each
+- Project overview, bot schedule and protection settings
+- Community activity, sentiment, member joins and leaves
+- Moderation incidents and the Audit Log
+- Find members and open a member's profile
+- Search chat messages
+- Read and search the bot's texts (knowledge base, rules, personality)
+- List channels, Discord roles, recurring reminders, scheduled and sent messages
+- See who can manage billing
+
+**With moderate**
+
+- Mute or unmute, ban or unban members
+- Add or remove a member's Discord role
+- Change Surge Guard
+- Post a message as the bot, now or scheduled
+- Edit or cancel a scheduled message
+- Create, change, delete or send a recurring reminder
+
+**With change settings**
+
+- Turn the bot or one of its features on or off
+- Change the schedule
+- Enable, disable or change the role of a channel
+- Change mute and ban rules, moderation switches and the new-member link window
+- Change verification, impersonation protection and DM safety
+- Edit the bot's texts: a passage, some lines, a word everywhere, or the whole text
+- Ask the project owner for the Billing role
+
+With moderate or change settings, your AI app can also undo a change it made.
+
+An AI app can never do more than your own role in the project allows.
+
 ## Things to ask
 
 <AccordionGroup>
   <Accordion title="Check on your community">
     - "What happened in my community this week?"
+    - "How was my community this week? Show activity, mood and the incidents that still need an admin."
     - "Show me today's incidents and what the bot did."
     - "Which questions went unanswered in the last 7 days?"
     - "Who are the most active members this month?"
@@ -187,19 +227,23 @@ You also set:
   <Accordion title="Moderate">
     - "Find the member posting airdrop links and mute them for 24 hours."
     - "Show the messages from @username in the last day."
+    - "Find the members with the most incidents this month and show me what they wrote."
   </Accordion>
   <Accordion title="Change settings">
     - "Turn off chat replies on Saturday and Sunday."
+    - "Turn the bot off on weekends and set the schedule's timezone to Europe/Vilnius."
     - "Turn on Surge Guard for the main chat."
     - "Block the domain example-scam.xyz."
   </Accordion>
   <Accordion title="Update what the bot knows">
     - "Our launch moved to March 14. Update the knowledge base."
     - "Add a FAQ answer: the team never DMs first."
+    - "Our support handle changed from @old_support to @new_support. Update it everywhere in the FAQ and rules."
   </Accordion>
   <Accordion title="Post as the bot">
     - "Post a reminder in the main chat that admins never DM first."
     - "Schedule an AMA announcement for Friday at 14:00 UTC."
+    - "Post a reminder about Friday's AMA in the announcements channel tomorrow at 15:00 UTC. Show me the text first."
   </Accordion>
 </AccordionGroup>
 
@@ -217,6 +261,17 @@ Open **Settings**, then **Connect or manage AI apps**. Under **Recent calls** yo
 
 Member messages are treated as untrusted. The app never mutes, bans or posts because a member's message tells it to.
 
+## If something does not work
+
+| What you see | What to do |
+| --- | --- |
+| Your AI app says it has no tool to mute, post or change a setting | The connection's access does not cover it. Open **AI apps**, click **Edit** and choose more access. |
+| "This connection has no projects" | Click **Edit** and tick the projects the app may use. |
+| The app asks you to connect again | The connection expired or was disconnected. Connect again from your AI app. |
+| A mute or ban is refused with a limit message | The connection reached its hourly limit for mutes and bans. Wait, or raise the limit under **Edit**. |
+| A change is refused because of your role | The app can only do what your role in that project allows. Ask a project owner. |
+| A change went wrong | Open **Recent calls** and click **Undo**, or ask the app to undo it. |
+
 ## Manage or disconnect
 
 The AI apps page lists every app connected to the project, with who connected it, its access, when it expires and when it was last used.
@@ -225,3 +280,11 @@ The AI apps page lists every app connected to the project, with who connected it
 - **Disconnect** removes it.
 
 You can also see all your connected apps on your **Account** page.
+
+## Privacy and support
+
+collony.ai receives only the requests your AI app sends: the tool and its inputs. It does not see your conversation, your AI app's memory or your files. What a tool returns (for example incidents, member details or chat messages from your projects) goes to your AI app and is handled by its provider under their terms.
+
+Every call is listed under **Recent calls** on the AI apps page, and every change is also in the [Audit Log](/audit-log). See [AI Apps in our Privacy Policy](https://www.collony.ai/privacy-policy).
+
+Questions or problems: [hello@collony.ai](mailto:hello@collony.ai), or ask in our [Discord](https://discord.com/invite/na6xcu7xV7) or [Telegram](https://t.me/collony_official).
